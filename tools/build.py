@@ -46,6 +46,25 @@ def render(en):
 BLOBS = {'SSCR03': [(0x7ad9, 1000), (0x7ec1, 1000), (0x82a9, 1000)], 'SSCR04': [(0x6f12, 304)]}
 
 
+def replacements(uid, unit, sites, tr, untranslated):
+    """{pos: English} for one unit; Japanese sites without a translation are added to the list."""
+    repl = {}
+    skip = uid in os.environ.get('TR_SKIP', '').split(',')          # debugging aid: leave these units untranslated
+    rd = lint.readings(uid, unit, sites)
+    text_at = {s[0]: s[3] for s in sites}
+    for pos, kind, pre, text, n in sites:
+        if pos in rd:
+            text = text_at[rd[pos]]                 # an item's kana reading (sort key) gets the item's name,
+        if text in tr and lint.wanted(uid, kind) and not skip and uid + ':' + kind not in os.environ.get('TR_SKIP', ''):
+            repl[pos] = render(tr[text])
+            if pos in rd:                           # cut so name + reading keep their size: no room to grow
+                n0 = next(s[4] for s in sites if s[0] == rd[pos])
+                repl[pos] = repl[pos][:max(1, n0 + n - len(scr.enc(repl[pos])) - 2)].rstrip() or repl[pos][:1]
+        elif scr.has_jp(text) and lint.wanted(uid, kind) and (len(scr.JP.findall(text)) >= 2 or kind != 'code'):
+            untranslated.append((uid, pos, text))
+    return repl
+
+
 def rebuild_container(name, data, exe, tr, stats, test=False):
     us = scr.units(name, data, exe)
     new_units = []
@@ -54,20 +73,8 @@ def rebuild_container(name, data, exe, tr, stats, test=False):
         if uid.startswith('SSCRstub'):
             new_units.append(unit); continue
         sites = scr.scan(unit)
-        repl, log = {}, []
-        skip = uid in os.environ.get('TR_SKIP', '').split(',')      # debugging aid: leave these units untranslated
-        rd = lint.readings(uid, unit, sites)
-        text_at = {s[0]: s[3] for s in sites}
-        for pos, kind, pre, text, n in sites:
-            if pos in rd:
-                text = text_at[rd[pos]]                 # an item's kana reading (sort key) gets the item's name,
-            if text in tr and lint.wanted(uid, kind) and not skip and uid + ':' + kind not in os.environ.get('TR_SKIP', ''):
-                repl[pos] = render(tr[text])
-                if pos in rd:                           # cut so name + reading keep their size: no room to grow
-                    n0 = next(s[4] for s in sites if s[0] == rd[pos])
-                    repl[pos] = repl[pos][:max(1, n0 + n - len(scr.enc(repl[pos])) - 2)].rstrip() or repl[pos][:1]
-            elif scr.has_jp(text) and lint.wanted(uid, kind) and (len(scr.JP.findall(text)) >= 2 or kind != 'code'):
-                stats['untranslated'].append((uid, pos, text))
+        log = []
+        repl = replacements(uid, unit, sites, tr, stats['untranslated'])
         if test and name == 'DATASCR':
             # lengthen a few already-English strings so they must take the island path
             k = 0

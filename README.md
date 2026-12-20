@@ -1,7 +1,7 @@
 # Shiren the Wanderer Gaiden: Swordswoman Asuka Arrives! — English translation (Dreamcast)
 
 A fan translation of *Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onna Kenshi Asuka Kenzan!* (Chunsoft / Sega, 2002),
-the Mystery Dungeon spin-off starring Asuka and Koppa. **Version 0.9 (beta)**: everything is translated, but only the
+the Mystery Dungeon spin-off starring Asuka and Koppa. **Version 0.9.1 (beta)**: everything is translated, but only the
 opening hours' worth of scenes have been checked on screen (see Known issues).
 
 ![Asuka Kenzan in English](docs/media/asuka-en.gif)
@@ -35,8 +35,8 @@ Asuka Kenzan! (Japan)*). Two of its tracks are patched:
 
 | track | Japanese SHA-1 | patched SHA-1 |
 |---|---|---|
-| track3.bin (or track03.bin) | `fe34137023454371285f9669d7cdcc664c543c71` | `beb0ee5c98e69bf9bf027fecd85a78cee421cbdf` |
-| track5.bin (or track05.bin) | `0ca4d7c3cacdac692b3e8235484e885d28bd03f9` | `71ced95c194fed25490bda1ff18b01dda9ee43b9` |
+| track3.bin (or track03.bin) | `fe34137023454371285f9669d7cdcc664c543c71` | `9f8f5ac1dd33ffcd7896150c25ab94a393fa2d43` |
+| track5.bin (or track05.bin) | `0ca4d7c3cacdac692b3e8235484e885d28bd03f9` | `4106598e426d284b6b11956265ca4a1d0805eb34` |
 
 Download the zip from the Releases page and apply both patches with [xdelta3](https://github.com/jmacd/xdelta) or
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher):

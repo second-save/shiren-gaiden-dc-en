@@ -48,6 +48,7 @@ EXTRA = {  # JP -> EN for sites outside the batches
     '{0107}エレキ箱{0102}が落ちている。\nそのかわり他のアイテムが\nあまり落ちていない。': '{0107}Electro Boxes{0102} appear here,\nbut few other items do.',
 }
 fixes = dict(EXTRA)
+fixes.update(json.load(open(os.path.join(ROOT, 'text', 'extra.json'))))     # pot names and texts, found after the batches
 short = os.path.join(ROOT, 'text', 'short.json')     # window-bound strings cut to the width of the Japanese they replace
 if os.path.exists(short):
     fixes.update({k: v for k, v in json.load(open(short)).items() if k not in EXTRA})

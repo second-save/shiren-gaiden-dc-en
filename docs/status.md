@@ -10,14 +10,18 @@ and which spot of the executable (the text-spacing call) a translation has to to
   Item, monster, trap and skill names are fixed in text/names.md; places and people in glossary.md.
 - How grown strings are placed (tools/scr.py rebuild):
   - message/format/menu/assignment strings in code jump to an island at the end of their unit and back
-    (`12 rel16`, hopping through dead string space when the unit is longer than a jump reaches). A format, menu or
-    assignment string is followed by an argument count and 2-byte operands: they move with it (trailer()).
+    (`12 rel16`, hopping through dead string space when the unit is longer than a jump reaches). Every string instruction except
+    dialogue (opcode 10) is followed by an argument count and 2-byte operands: they move with it (trailer()).
+    v0.9 left them behind for opcode 11 (battle, item, trap, shop messages): 638 broken lines, reset in combat.
   - strings reached through an export table (u32) or a self-relative u16 table are repointed; item/monster
     records are rebuilt whole. The u16 offsets are SIGNED: a target more than 0x7fff past its slot shows as
     garbage in game (the 55830f5 build had 591 of those, mostly item names). So table strings and records only
     go where every slot reaches: the tail if near enough, else holes left by export strings that moved out, by
     records evacuated to the tail, by code strings sent through a jump, and by four plain number tables
-    (build.py BLOBS) moved to the tail. tools/check.py follows all 2,062 slots after a rebuild.
+    (build.py BLOBS) moved to the tail. 
+    `1a 88 01 6f <s16> 00 00` holds a slot that may point backwards (OPERAND). Monsters, NPCs and skills have exact
+    layouts (MONSTERS/NPCS/SKILLS); only a monster's level records move. Run tools/check.py after every change to
+    scr.py: it follows every slot, walks those tables and runs every translated instruction through its jumps.
 - Disc layout: SSCR.BIN and DATASCR.BIN are written over DPFONT/S26RM04P.DAT and S24RM04P.DAT (Dream Passport
   browser fonts); both directory entries are pointed at S20RM04P.DAT.
 - Text engine: the game draws ASCII natively from the half-width font textures fontank000/001 (DATAAPP), one
@@ -34,6 +38,8 @@ and which spot of the executable (the text-spacing call) a translation has to to
   (n_fonticon00/01), by gfx/redraw.py, gfx/font.py and gfx/bg.py.
 - Movies: OP.SFD (narration, title subtitle, copyright line) and END.SFD (subtitles, staff roll, The End, copyright).
   tools/sfd.py re-encodes only the GOPs that change, each to the byte size it replaces, so the Sofdec mux is untouched.
+  They keep the original's B pictures (v0.9 had none, which probably is why the opening was reported slow; on the Mac
+  both play at normal speed).
 - DATABG.BIN (compressed, codec in tools/bgz.py, format in its docstring): in-engine title logo and copyright line,
   boot copyright screen, trial-version end screens demo01/demo03, and all 123 map-name cards (mapname00-17,
   MN00-MN9E), drawn by gfx/bg.py. Each entry is repacked into its own sector-aligned slot and its size in the
@@ -66,12 +72,16 @@ and which spot of the executable (the text-spacing call) a translation has to to
 - tools/bgz.py round-trips every DATABG entry; tools/sfd_diff.py: movie frames differ only in the edited ranges.
 - Patches re-applied to the Japanese tracks give the built tracks byte for byte.
 - In-game menu (Items / Other, status panel with place name, save prompt) and field dialogue with villagers.
-- Not seen in game: dungeons, item/monster names and descriptions, shops, map-name cards, the
+- v0.9.1 (2026-12-20): loading a diary and fighting on floor 1 up to the score screen, no reset (both reset in v0.9).
+- Not seen in game: pots, deeper floors, most item/monster names and descriptions, shops, map-name cards, the
   floor counter and spirit emblem, the in-engine staff cards, anything in region 2.
 
 ## Testing notes
 - tools/fc.sh runs Flycast with HOME=work/fc/home. Kill it with `kill -9` and check with pgrep: a plain kill can
   leave it alive, and a second instance then fails at start ("Verify Failed" in the log, black window).
+- tools/fight.sh NAME DISC STEPS: cold boot, load the save in work/fc/states, enter the first dungeon, random walk
+  and attacks, counts resets. Memory cards live in work/fc/save; STATE=file tools/fc.sh starts from a save state
+  (a state keeps the scripts of the build it was made on).
 - A reset to the BIOS logs `SYS_MISC 1`; tools/boot.sh prints the count.
 
 ## Commands

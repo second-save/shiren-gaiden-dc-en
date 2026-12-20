@@ -2,7 +2,8 @@
 
 Only the GOPs whose frames change are re-encoded, each to exactly the byte size of the GOP it replaces
 (zero stuffing), so every pack keeps its place and the audio interleave/buffering is untouched.
-Re-encoded GOPs are I/P only; the video PES timestamps inside them are rewritten.
+Re-encoded GOPs keep the original's two B pictures between anchors: the game's player drops B pictures to keep up, and
+a stretch with none (v0.9) played in slow motion. The video PES timestamps inside them are rewritten.
 
   patch(src, dst, edit)   edit(n, frame HxWx3 uint8 array) -> new array, or None when frame n is unchanged
 """
@@ -86,7 +87,7 @@ def encode(raw, q, mats):
         if m:
             extra += [opt, ','.join(map(str, m))]
     r = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (W, H), '-r', '30', '-i', '-',
-                        '-c:v', 'mpeg1video', '-q:v', str(q), '-g', '300', '-bf', '0'] + extra + ['-f', 'mpeg1video', '-'],
+                        '-c:v', 'mpeg1video', '-q:v', str(q), '-g', '300', '-bf', '2', '-b_strategy', '0', '-sc_threshold', '1000000000'] + extra + ['-f', 'mpeg1video', '-'],
                        input=raw, stdout=subprocess.PIPE, check=True).stdout
     return r[:-4] if r.endswith(b'\0\0\1\xb7') else r
 
@@ -160,14 +161,18 @@ def patch(src, dst, edit):
             chunk.append(fr if new is None else new)
         if changed and len(chunk) == cnt:
             es[ga:gb] = fit(b''.join(c.tobytes() for c in chunk), gb - ga, seq)
-            dirty.append((ga, gb, first_disp))
+            dirty.append((ga, gb, first_disp, bisect.bisect_left(ppos, ga), cnt))
             if len(dirty) % 20 == 0:
                 print('  re-encoded %d GOPs (frame %d)' % (len(dirty), first_disp), flush=True)
     # new picture positions inside dirty GOPs, then write payloads + timestamps back
-    newpics = {}
-    for ga, gb, first_disp in dirty:
-        for k, m in enumerate(re.finditer(rb'\x00\x00\x01\x00', bytes(es[ga:gb]))):
-            newpics[ga + m.start()] = first_disp + k
+    newpics = {}                                      # position -> (display index, decode index)
+    for ga, gb, first_disp, coded, cnt in dirty:
+        hits = [ga + m.start() for m in re.finditer(rb'\x00\x00\x01\x00', bytes(es[ga:gb]))]
+        refs = [es[q + 4] << 2 | es[q + 5] >> 6 for q in hits]
+        kinds = [es[q + 5] >> 3 & 7 for q in hits]    # 1 I, 2 P, 3 B
+        assert sorted(refs) == list(range(cnt)) and kinds.count(1) == 1 and kinds.count(3) >= (cnt - 2) // 3, (first_disp, kinds)
+        for k, (q, r) in enumerate(zip(hits, refs)):
+            newpics[q] = first_disp + r, coded + k
     npos = sorted(newpics)
     dstart = [g[0] for g in dirty]
     for (o, n, to, tl), a in zip(slots, bounds):
@@ -176,8 +181,8 @@ def patch(src, dst, edit):
         if tl > 1 and k >= 0 and (dirty[k][1] > a):          # packet overlaps a re-encoded GOP
             j = bisect.bisect_left(npos, a)
             if j < len(npos) and npos[j] < a + n:
-                pts = pts0 + newpics[npos[j]] * TICK
-                d[to:to + tl] = stamp(pts, 2) if tl == 5 else stamp(pts, 3) + stamp(pts - TICK, 1)
+                pts, dts = (pts0 + x * TICK for x in newpics[npos[j]])
+                d[to:to + tl] = stamp(pts, 2) if tl == 5 else stamp(pts, 3) + stamp(dts, 1)      # as the original does
             elif first_pic(a, a + n) is None or dirty[k][0] <= a:
                 # no picture starts here any more; stuffing must come before the STD buffer field
                 std = bytes(d[to - 2:to]) if d[to - 2] & 0xc0 == 0x40 else b''

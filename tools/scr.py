@@ -28,9 +28,12 @@ SITE = re.compile(
     rb'|(?P<menu>\x61\x13' + OPERAND + rb'[\x00-\xff]{2})(?P<s3>' + TXT + rb'+)\x00'
     rb'|(?P<set>\x98(?:\x00[\x00-\x03]|\xb8\x00))(?P<s4>' + TXT + rb'+)\x00'      # string assign
     rb'|(?P<dbg>\x61\x0c)(?P<s5>' + TXT + rb'+)\x00')                               # debug print, never shown
-RAW = re.compile(rb'(?<![\x81-\x9f\xe0-\xea])(' + TXT + rb'{2,})\x00')
+LABEL = rb'(?<=\x00)(?:\x8f\x82|\x96\xee|\x8f\xf1|\x9a\xe2)'      # one-kanji item categories: shield, arrow, staff, pot
+RAW = re.compile(rb'(?<![\x81-\x9f\xe0-\xea])(' + TXT + rb'{2,}|' + LABEL + rb')\x00')
 JP = re.compile(r'[ぁ-ゖァ-ヺ一-鿿々〆]')
 NAME = 'アスカ＠'  # player-name macro, kept verbatim
+PLAIN = re.compile(r'[ぁ-んァ-ヶー]{2}|壺|[一-鿿]{3}')
+SHORT = {'盾', '矢', '杖', '壺', '呪詛', '×石'}      # names too short for the rule in scan()
 
 
 def has_jp(t):
@@ -84,8 +87,10 @@ def scan(buf, start=0, end=None):
             t = _dec(m.group(1))
         except UnicodeDecodeError:
             continue
-        # raw hits are unanchored: keep only plausible text (2+ JP chars, no rare level-2 kanji)
-        if len(JP.findall(t.replace(NAME, ''))) >= 2 and not re.search(rb'(?:^|[^\x81-\x9f\xe0-\xea])(?:\x98[\x9f-\xfc]|[\x99-\x9f\xe0-\xea].)', m.group(1)):
+        # raw hits are unanchored: keep only plausible text (2+ JP chars; with a rare level-2 kanji, such as the one
+        # for "pot", only next to a run of kana or of three kanji)
+        if t in SHORT or len(JP.findall(t.replace(NAME, ''))) >= 2 and (PLAIN.search(t) or not re.search(
+                rb'(?:^|[^\x81-\x9f\xe0-\xea])(?:\x98[\x9f-\xfc]|[\x99-\x9f\xe0-\xea].)', m.group(1))):
             sites.append((m.start(), 'raw', b'', t, m.end() - m.start()))
     sites.sort()
     return sites
@@ -105,12 +110,50 @@ def units(name, data, exe=None):
     return out
 
 
+# slots the search in table_entry gets wrong: {(unit name, string): slots}. [] = its only match is a chance one.
+SLOT = {(b'ITEMMSG', 0x5fd8): []}
+OPERAND = re.compile(rb'(?=\x1a\x88\x01\x6f..\x00\x00)', re.S)     # instruction with a signed slot: always a string
+MONSTERS, NPCS = (0x504, 0x65e), (0x65e, 0x76e)         # CHRDATA slot tables
+SKILLS = range(0x7cc7, 0x840b, 0x14)                    # ITEMDATA rows: u16 id, slots: help +2, name +6, reading +8
+
+
+def follow(unit, p):
+    return p + struct.unpack_from('<h', unit, p)[0]
+
+
+def known_slots(unit, pos):
+    """The slots of a string whose table layout is known, else None."""
+    name = unit[:16].rstrip(b'\0')
+    if name == b'ITEMDATA':
+        ps = [r + d for r in SKILLS for d in (2, 6, 8) if follow(unit, r + d) == pos]
+        if ps:
+            return ps
+    ps = [m.start() + 4 for m in OPERAND.finditer(unit) if follow(unit, m.start() + 4) == pos]
+    return ps or SLOT.get((name, pos))
+
+
+def tiers(unit):
+    """{start: [slots]} of the CHRDATA monster level records (52 bytes, then the name). A monster slot leads to a
+    family: u16 id, u16 slot of the model name, 6 bytes, then one slot per level up to the model name."""
+    out = {}
+    for p in range(*MONSTERS, 2):
+        fam = follow(unit, p)
+        for q in range(fam + 10, follow(unit, fam + 2), 2):
+            ps = out.setdefault(follow(unit, q), [])
+            if q not in ps:
+                ps.append(q)
+    return out
+
+
 def table_entry(unit, pos, every=False):
     """Address of the self-relative u16 table entry that points at the raw string at pos (None if not unique)."""
     def target(p):
         return p + struct.unpack_from('<H', unit, p)[0]
     def is_str(t):
         return 0 < t < len(unit) and unit[t - 1] == 0
+    ks = known_slots(unit, pos)
+    if ks is not None:
+        return ks if every else (ks or [None])[0]
     c = [p for p in range(max(0, pos - 0x1000), pos - 1) if target(p) == pos
          and (is_str(target(p + 2)) or is_str(target(p - 2)))]
     if len(c) > 1:      # chance hits have one string neighbour at most; a real table entry has two
@@ -202,7 +245,16 @@ def records(unit, raws, hmax=96):
         out.append((sorted(v), t, ce, ch, inner, ce in starts or ce in c_at))
     # strings must close the record: true when the next record (or string) starts right behind, for most of them
     share = sum(r[5] for r in out) / max(len(out), 1)
-    return [r[:5] for r in out] if share >= 0.6 else [r[:5] for r in out if r[5]]
+    out = [r[:5] for r in out] if share >= 0.6 else [r[:5] for r in out if r[5]]
+    if unit.startswith(b'CHRDATA\0'):             # exact layout: the search above also hits stats and model names here
+        out = [r for r in out if all(NPCS[0] <= p < NPCS[1] for p, _ in r[0])]
+        at = {s[0]: s for s in raws}
+        for t, ps in tiers(unit).items():
+            s = at.get(t + 52) or at.get(t + 50)  # a monster id of 0x91f reads as a control code before the name
+            if s:
+                out.append((sorted((p, t) for p in ps), t, s[0] + s[4], [s], {}))
+        out.sort(key=lambda r: r[1])
+    return out
 
 
 DATASCR_INDEX = 0x8c173008 - 0x8c010000  # 59 x (u32 offset, u24 size | type<<24) in 1NOSDC.BIN
@@ -213,12 +265,13 @@ ARG_LEADS = {0x88, 0xb0, 0xb8, 0x70, 0x48, 0x80, 0x97, 0x00, 0xf0}     # operand
 
 
 def trailer(unit, pos, kind, n):
-    """Bytes after a fmt/menu/set string that belong to the same instruction: an argument count and that many
-    2-byte operands. They have to move with the string. None when the bytes do not parse (the string stays put)."""
-    if kind not in ('fmt', 'menu', 'set'):
+    """Bytes after a string that belong to the same instruction: an argument count and that many 2-byte operands
+    (opcode 11 and the fmt/menu/set ones; dialogue, opcode 10, has none). They have to move with the string: the game
+    resets when it reads a jump as the count. None when the bytes do not parse (the string stays put)."""
+    if kind not in ('fmt', 'menu', 'set') and unit[pos] != 0x11:
         return b''
     end = pos + n + 1 + 2 * unit[pos + n]
-    if unit[pos + n] > 8 or end >= len(unit) or unit[end] not in NEXT_OPS \
+    if unit[pos + n] > 8 or end >= len(unit) or kind != 'code' and unit[end] not in NEXT_OPS \
             or any(unit[q] not in ARG_LEADS for q in range(pos + n + 1, end, 2)):
         return None
     return unit[pos + n:end]
