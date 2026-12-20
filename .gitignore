@@ -1,0 +1,9 @@
+rom/
+work/
+build/
+dist/
+*.7z
+.DS_Store
+__pycache__/
+gfx/disc/
+/\[GDI\]*

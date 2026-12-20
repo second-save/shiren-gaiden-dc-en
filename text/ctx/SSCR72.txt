@@ -1,0 +1,3 @@
+00406 fmt "skip opening"
+0041e menu "yes"
+00429 menu "no"

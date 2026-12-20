@@ -1,0 +1,1219 @@
+[
+{
+"id": "SSCR76:000cd",
+"kind": "code",
+"jp": "尨"
+},
+{
+"id": "SSCR76:000f5",
+"kind": "code",
+"jp": "髣"
+},
+{
+"id": "SSCR76:00359",
+"kind": "code",
+"jp": "嘶"
+},
+{
+"id": "SSCR76:00387",
+"kind": "code",
+"jp": "驅"
+},
+{
+"id": "SSCR76:003af",
+"kind": "code",
+"jp": "蜑"
+},
+{
+"id": "SSCR76:0046f",
+"kind": "code",
+"jp": "掛"
+},
+{
+"id": "SSCR76:00497",
+"kind": "code",
+"jp": "中"
+},
+{
+"id": "SSCR76:004ab",
+"kind": "code",
+"jp": "煕"
+},
+{
+"id": "SSCR76:008ea",
+"kind": "set",
+"jp": "%s CAMPバグ"
+},
+{
+"id": "SSCR76:00a25",
+"kind": "set",
+"jp": "%sの箱"
+},
+{
+"id": "SSCR76:00a3e",
+"kind": "set",
+"jp": "%sの箱[%d]"
+},
+{
+"id": "SSCR76:00aac",
+"kind": "set",
+"jp": "白紙:%s"
+},
+{
+"id": "SSCR76:00abd",
+"kind": "set",
+"jp": "転写:%s"
+},
+{
+"id": "SSCR76:00ad6",
+"kind": "set",
+"jp": "%sの秘技書"
+},
+{
+"id": "SSCR76:00b47",
+"kind": "set",
+"jp": "%d本の%s"
+},
+{
+"id": "SSCR76:00b63",
+"kind": "set",
+"jp": "%d個の%s"
+},
+{
+"id": "SSCR76:00f34",
+"kind": "set",
+"jp": "%sの箱"
+},
+{
+"id": "SSCR76:00f44",
+"kind": "set",
+"jp": "%sの箱[%d]"
+},
+{
+"id": "SSCR76:00fa0",
+"kind": "set",
+"jp": "白紙:%s"
+},
+{
+"id": "SSCR76:00fb1",
+"kind": "set",
+"jp": "転写:%s"
+},
+{
+"id": "SSCR76:00fe0",
+"kind": "set",
+"jp": "%sの秘技書"
+},
+{
+"id": "SSCR76:0108a",
+"kind": "set",
+"jp": "%d本の%s"
+},
+{
+"id": "SSCR76:010a6",
+"kind": "set",
+"jp": "%d個の%s"
+},
+{
+"id": "SSCR76:0110a",
+"kind": "code",
+"jp": "罠師の腕輪を装備していない。"
+},
+{
+"id": "SSCR76:01155",
+"kind": "code",
+"jp": "壺から 手が抜けない!"
+},
+{
+"id": "SSCR76:01214",
+"kind": "code",
+"jp": "撃つものを 装備していない。"
+},
+{
+"id": "SSCR76:01269",
+"kind": "code",
+"jp": "壺から 手が抜けない!"
+},
+{
+"id": "SSCR76:01355",
+"kind": "raw",
+"jp": "道具",
+"max": 4
+},
+{
+"id": "SSCR76:0135a",
+"kind": "raw",
+"jp": "足元",
+"max": 4
+},
+{
+"id": "SSCR76:0135f",
+"kind": "raw",
+"jp": "ワナ",
+"max": 4
+},
+{
+"id": "SSCR76:01364",
+"kind": "raw",
+"jp": "出口",
+"max": 4
+},
+{
+"id": "SSCR76:01369",
+"kind": "raw",
+"jp": "階段",
+"max": 4
+},
+{
+"id": "SSCR76:0136e",
+"kind": "raw",
+"jp": "マップ",
+"max": 6
+},
+{
+"id": "SSCR76:01375",
+"kind": "raw",
+"jp": "中断",
+"max": 4
+},
+{
+"id": "SSCR76:0137a",
+"kind": "raw",
+"jp": "その他",
+"max": 6
+},
+{
+"id": "SSCR76:01381",
+"kind": "raw",
+"jp": "爆破",
+"max": 4
+},
+{
+"id": "SSCR76:01386",
+"kind": "raw",
+"jp": "秘技",
+"max": 4
+},
+{
+"id": "SSCR76:01392",
+"kind": "raw",
+"jp": "歩く",
+"max": 4
+},
+{
+"id": "SSCR76:01397",
+"kind": "raw",
+"jp": "足踏み",
+"max": 6
+},
+{
+"id": "SSCR76:0139e",
+"kind": "raw",
+"jp": "攻撃",
+"max": 4
+},
+{
+"id": "SSCR76:013a3",
+"kind": "raw",
+"jp": "とくぎ",
+"max": 6
+},
+{
+"id": "SSCR76:013aa",
+"kind": "raw",
+"jp": "もどる",
+"max": 6
+},
+{
+"id": "SSCR76:013b1",
+"kind": "raw",
+"jp": "地形",
+"max": 4
+},
+{
+"id": "SSCR76:013b6",
+"kind": "raw",
+"jp": "戦闘終了",
+"max": 8
+},
+{
+"id": "SSCR76:01619",
+"kind": "fmt",
+"jp": "[救助への道]"
+},
+{
+"id": "SSCR76:0164c",
+"kind": "fmt",
+"jp": "[エラー？]"
+},
+{
+"id": "SSCR76:01690",
+"kind": "fmt",
+"jp": "武器 %d"
+},
+{
+"id": "SSCR76:016c4",
+"kind": "fmt",
+"jp": "　盾 %d"
+},
+{
+"id": "SSCR76:0178d",
+"kind": "fmt",
+"jp": "攻撃力 %d"
+},
+{
+"id": "SSCR76:0179e",
+"kind": "fmt",
+"jp": "防御力 %d"
+},
+{
+"id": "SSCR76:017c7",
+"kind": "fmt",
+"jp": " 満腹度 %3d/%3d %"
+},
+{
+"id": "SSCR76:017f8",
+"kind": "fmt",
+"jp": " ちから %3d/%3d"
+},
+{
+"id": "SSCR76:0181a",
+"kind": "fmt",
+"jp": " 経験値 %7d"
+},
+{
+"id": "SSCR76:01cb9",
+"kind": "set",
+"jp": "しない"
+},
+{
+"id": "SSCR76:01cca",
+"kind": "set",
+"jp": "行う"
+},
+{
+"id": "SSCR76:01cf3",
+"kind": "code",
+"jp": "マップ表示を"
+},
+{
+"id": "SSCR76:01d02",
+"kind": "code",
+"jp": "%s設定にしました。"
+},
+{
+"id": "SSCR76:01fa1",
+"kind": "fmt",
+"jp": "何も持っていない"
+},
+{
+"id": "SSCR76:0240c",
+"kind": "fmt",
+"jp": "足元"
+},
+{
+"id": "SSCR76:02419",
+"kind": "fmt",
+"jp": "どれを？"
+},
+{
+"id": "SSCR76:024bd",
+"kind": "fmt",
+"jp": "何も持っていない"
+},
+{
+"id": "SSCR76:02721",
+"kind": "fmt",
+"jp": "足元"
+},
+{
+"id": "SSCR76:0272e",
+"kind": "fmt",
+"jp": "どれを？"
+},
+{
+"id": "SSCR76:027cb",
+"kind": "fmt",
+"jp": "何も持っていない"
+},
+{
+"id": "SSCR76:02b13",
+"kind": "fmt",
+"jp": "何も持っていない"
+},
+{
+"id": "SSCR76:02ef2",
+"kind": "code",
+"jp": "%sを ひろった。"
+},
+{
+"id": "SSCR76:02fb9",
+"kind": "code",
+"jp": "これは %sだ。"
+},
+{
+"id": "SSCR76:02ff2",
+"kind": "code",
+"jp": "持ち物が いっぱいで ひろえない。"
+},
+{
+"id": "SSCR76:03037",
+"kind": "code",
+"jp": "%sに のった。"
+},
+{
+"id": "SSCR76:03194",
+"kind": "raw",
+"jp": "投げる",
+"max": 6
+},
+{
+"id": "SSCR76:03252",
+"kind": "menu",
+"jp": "ひろう"
+},
+{
+"id": "SSCR76:0326f",
+"kind": "menu",
+"jp": "ふむ"
+},
+{
+"id": "SSCR76:034dc",
+"kind": "menu",
+"jp": "すてる"
+},
+{
+"id": "SSCR76:0359d",
+"kind": "menu",
+"jp": "かじる"
+},
+{
+"id": "SSCR76:035d3",
+"kind": "menu",
+"jp": "出す"
+},
+{
+"id": "SSCR76:035f1",
+"kind": "menu",
+"jp": "すてる"
+},
+{
+"id": "SSCR76:03614",
+"kind": "menu",
+"jp": "すてる"
+},
+{
+"id": "SSCR76:03676",
+"kind": "menu",
+"jp": "名前"
+},
+{
+"id": "SSCR76:03687",
+"kind": "menu",
+"jp": "説明"
+},
+{
+"id": "SSCR76:0385d",
+"kind": "fmt",
+"jp": "↓武器"
+},
+{
+"id": "SSCR76:03872",
+"kind": "fmt",
+"jp": "↓盾"
+},
+{
+"id": "SSCR76:039e9",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR76:039f4",
+"kind": "code",
+"jp": "呪われていて 読むことができない！"
+},
+{
+"id": "SSCR76:03a5b",
+"kind": "code",
+"jp": "壺から 手が抜けない!"
+},
+{
+"id": "SSCR76:03ae9",
+"kind": "code",
+"jp": "手が壺に はまっていて"
+},
+{
+"id": "SSCR76:03b01",
+"kind": "code",
+"jp": "%sを ひろえない。"
+},
+{
+"id": "SSCR76:03be1",
+"kind": "fmt",
+"jp": " なにも入っていない"
+},
+{
+"id": "SSCR76:03d1d",
+"kind": "raw",
+"jp": "ガマの油",
+"max": 8
+},
+{
+"id": "SSCR76:03d98",
+"kind": "raw",
+"jp": "%sの手",
+"max": 6
+},
+{
+"id": "SSCR76:03e3b",
+"kind": "menu",
+"jp": "まとめて出す"
+},
+{
+"id": "SSCR76:03e59",
+"kind": "menu",
+"jp": "まとめておく"
+},
+{
+"id": "SSCR76:03e7c",
+"kind": "menu",
+"jp": "まとめてすてる"
+},
+{
+"id": "SSCR76:03ea4",
+"kind": "menu",
+"jp": "まとめておく"
+},
+{
+"id": "SSCR76:03ebd",
+"kind": "menu",
+"jp": "まとめてすてる"
+},
+{
+"id": "SSCR76:03f18",
+"kind": "set",
+"jp": "%d個のアイテムを"
+},
+{
+"id": "SSCR76:03fbe",
+"kind": "fmt",
+"jp": "足元には何も落ちていない"
+},
+{
+"id": "SSCR76:04138",
+"kind": "menu",
+"jp": "みわたす"
+},
+{
+"id": "SSCR76:0414d",
+"kind": "menu",
+"jp": "やり直し"
+},
+{
+"id": "SSCR76:0415d",
+"kind": "menu",
+"jp": "あきらめる"
+},
+{
+"id": "SSCR76:04189",
+"kind": "menu",
+"jp": "階数選択"
+},
+{
+"id": "SSCR76:041ab",
+"kind": "menu",
+"jp": "セーブして中断"
+},
+{
+"id": "SSCR76:041c1",
+"kind": "menu",
+"jp": "セーブして続行"
+},
+{
+"id": "SSCR76:041dc",
+"kind": "menu",
+"jp": "メッセージ速度"
+},
+{
+"id": "SSCR76:041f7",
+"kind": "menu",
+"jp": "サウンド"
+},
+{
+"id": "SSCR76:0421f",
+"kind": "menu",
+"jp": "%sぷるぷるぱっく{0102}"
+},
+{
+"id": "SSCR76:04242",
+"kind": "menu",
+"jp": "コントローラ"
+},
+{
+"id": "SSCR76:0426e",
+"kind": "menu",
+"jp": "お礼の呪文"
+},
+{
+"id": "SSCR76:0428f",
+"kind": "menu",
+"jp": "Ｃキャンペーン"
+},
+{
+"id": "SSCR76:045a4",
+"kind": "raw",
+"jp": "です。\n　\n助けてくれた人に感謝の気持ちをこめて\n知らせてあげてくださいね。\n",
+"max": 74
+},
+{
+"id": "SSCR76:0461c",
+"kind": "fmt",
+"jp": "お礼の呪文は {0107}%s{0102} %s"
+},
+{
+"id": "SSCR76:0464e",
+"kind": "raw",
+"jp": "あきらめて八神楽の森へもどりますか？",
+"max": 36
+},
+{
+"id": "SSCR76:046ea",
+"kind": "menu",
+"jp": "はい"
+},
+{
+"id": "SSCR76:046f6",
+"kind": "menu",
+"jp": "いいえ"
+},
+{
+"id": "SSCR76:047ba",
+"kind": "raw",
+"jp": "ここではキーコンフィグできません。",
+"max": 34
+},
+{
+"id": "SSCR76:048e0",
+"kind": "raw",
+"jp": "タイプＡ",
+"max": 8
+},
+{
+"id": "SSCR76:048e9",
+"kind": "raw",
+"jp": "タイプＢ",
+"max": 8
+},
+{
+"id": "SSCR76:048f2",
+"kind": "raw",
+"jp": "タイプＣ",
+"max": 8
+},
+{
+"id": "SSCR76:048fb",
+"kind": "raw",
+"jp": "もどる",
+"max": 6
+},
+{
+"id": "SSCR76:049ed",
+"kind": "menu",
+"jp": "操作%s"
+},
+{
+"id": "SSCR76:04a05",
+"kind": "menu",
+"jp": "操作%s"
+},
+{
+"id": "SSCR76:04b5a",
+"kind": "code",
+"jp": "コントローラを"
+},
+{
+"id": "SSCR76:04b6b",
+"kind": "code",
+"jp": "%sに しました。"
+},
+{
+"id": "SSCR76:04d58",
+"kind": "raw",
+"jp": "おそい",
+"max": 6
+},
+{
+"id": "SSCR76:04d5f",
+"kind": "raw",
+"jp": "ふつう",
+"max": 6
+},
+{
+"id": "SSCR76:04d66",
+"kind": "raw",
+"jp": "はやい",
+"max": 6
+},
+{
+"id": "SSCR76:04d6d",
+"kind": "raw",
+"jp": "とまる",
+"max": 6
+},
+{
+"id": "SSCR76:04d82",
+"kind": "fmt",
+"jp": "メッセージ速度を設定します。"
+},
+{
+"id": "SSCR76:04ee5",
+"kind": "code",
+"jp": "メッセージ速度を"
+},
+{
+"id": "SSCR76:04ef8",
+"kind": "code",
+"jp": "%sに しました。"
+},
+{
+"id": "SSCR76:04f42",
+"kind": "raw",
+"jp": "モノラル",
+"max": 8
+},
+{
+"id": "SSCR76:04f4b",
+"kind": "raw",
+"jp": "ステレオ",
+"max": 8
+},
+{
+"id": "SSCR76:04f64",
+"kind": "fmt",
+"jp": "サウンドモードを設定します。"
+},
+{
+"id": "SSCR76:050a7",
+"kind": "code",
+"jp": "サウンドモードを"
+},
+{
+"id": "SSCR76:050ba",
+"kind": "code",
+"jp": "%sに しました。"
+},
+{
+"id": "SSCR76:0512f",
+"kind": "fmt",
+"jp": "ぷるぷるぱっくを設定します。"
+},
+{
+"id": "SSCR76:0528a",
+"kind": "code",
+"jp": "ぷるぷるぱっくを"
+},
+{
+"id": "SSCR76:0529d",
+"kind": "code",
+"jp": "%sに しました。"
+},
+{
+"id": "SSCR76:053e7",
+"kind": "code",
+"jp": "これは ひろえない。"
+},
+{
+"id": "SSCR76:05414",
+"kind": "code",
+"jp": "ここには おけない。"
+},
+{
+"id": "SSCR76:058ce",
+"kind": "code",
+"jp": "見えないので読めない!"
+},
+{
+"id": "SSCR76:059f4",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR76:05a09",
+"kind": "code",
+"jp": "呪われていて 飲むことができない！"
+},
+{
+"id": "SSCR76:05a3a",
+"kind": "code",
+"jp": "呪われていて 食べることができない！"
+},
+{
+"id": "SSCR76:05a63",
+"kind": "code",
+"jp": "呪われていて 使うことができない！"
+},
+{
+"id": "SSCR76:0600e",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR76:0602f",
+"kind": "code",
+"jp": "%sの呪文を"
+},
+{
+"id": "SSCR76:0603e",
+"kind": "code",
+"jp": "書き込んだ。"
+},
+{
+"id": "SSCR76:06050",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR76:0605b",
+"kind": "code",
+"jp": "%sの呪文を 書き込んだ。"
+},
+{
+"id": "SSCR76:064f7",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR76:0652e",
+"kind": "code",
+"jp": "%d個の回路を 取りつけた。"
+},
+{
+"id": "SSCR76:0654f",
+"kind": "code",
+"jp": "アイテムは 取りつけられなかった。"
+},
+{
+"id": "SSCR76:06576",
+"kind": "code",
+"jp": "%sの中に"
+},
+{
+"id": "SSCR76:065b1",
+"kind": "code",
+"jp": "%d個のアイテムを 入れた。"
+},
+{
+"id": "SSCR76:065d2",
+"kind": "code",
+"jp": "アイテムは 入らなかった。"
+},
+{
+"id": "SSCR76:06a4f",
+"kind": "code",
+"jp": "%sを 装備した。"
+},
+{
+"id": "SSCR76:06aea",
+"kind": "code",
+"jp": "なんと！"
+},
+{
+"id": "SSCR76:06af5",
+"kind": "code",
+"jp": "%sは 呪われていた!"
+},
+{
+"id": "SSCR76:06b73",
+"kind": "code",
+"jp": "%sを はずした。"
+},
+{
+"id": "SSCR76:06c42",
+"kind": "code",
+"jp": "%sの中から"
+},
+{
+"id": "SSCR76:06c53",
+"kind": "code",
+"jp": "%sを 出した。"
+},
+{
+"id": "SSCR76:06ca1",
+"kind": "code",
+"jp": "持ち物が いっぱいで とり出せない。"
+},
+{
+"id": "SSCR76:06d8c",
+"kind": "code",
+"jp": "%sの中から"
+},
+{
+"id": "SSCR76:06da7",
+"kind": "code",
+"jp": "アイテムは とり出せなかった。"
+},
+{
+"id": "SSCR76:06dca",
+"kind": "code",
+"jp": "%d個のアイテムを とり出した。"
+},
+{
+"id": "SSCR76:06e79",
+"kind": "code",
+"jp": "%sを おきなおした。"
+},
+{
+"id": "SSCR76:06f5c",
+"kind": "code",
+"jp": "%sを おいた。"
+},
+{
+"id": "SSCR76:070c9",
+"kind": "code",
+"jp": "アイテムは おけなかった。"
+},
+{
+"id": "SSCR76:070e8",
+"kind": "code",
+"jp": "%d個のアイテムを おいた。"
+},
+{
+"id": "SSCR76:07219",
+"kind": "code",
+"jp": "%sを ひろった。"
+},
+{
+"id": "SSCR76:072dd",
+"kind": "code",
+"jp": "これは %sだ。"
+},
+{
+"id": "SSCR76:0730a",
+"kind": "code",
+"jp": "持ち物が いっぱいで ひろえない。"
+},
+{
+"id": "SSCR76:0747a",
+"kind": "code",
+"jp": "%sを ひろって"
+},
+{
+"id": "SSCR76:074b0",
+"kind": "code",
+"jp": "%sを おいた。"
+},
+{
+"id": "SSCR76:07531",
+"kind": "code",
+"jp": "これは %sだ。"
+},
+{
+"id": "SSCR76:07647",
+"kind": "code",
+"jp": "%sに のった。"
+},
+{
+"id": "SSCR76:07674",
+"kind": "code",
+"jp": "手がぬけねー。"
+},
+{
+"id": "SSCR76:0769e",
+"kind": "code",
+"jp": "口あかねー。"
+},
+{
+"id": "SSCR76:078c7",
+"kind": "code",
+"jp": "%sは すてられなかった。"
+},
+{
+"id": "SSCR76:07960",
+"kind": "code",
+"jp": "%sを すてた。"
+},
+{
+"id": "SSCR76:07a88",
+"kind": "code",
+"jp": "アイテムは すてられなかった。"
+},
+{
+"id": "SSCR76:07ac1",
+"kind": "code",
+"jp": "%d個のアイテムを すてた。"
+},
+{
+"id": "SSCR76:07cc3",
+"kind": "fmt",
+"jp": "なし"
+},
+{
+"id": "SSCR76:07dc9",
+"kind": "fmt",
+"jp": "技を覚えていない。"
+},
+{
+"id": "SSCR76:07e25",
+"kind": "fmt",
+"jp": "技を封じられている。"
+},
+{
+"id": "SSCR76:0809f",
+"kind": "fmt",
+"jp": "{010B}消費気力 %dポイント{0102}"
+},
+{
+"id": "SSCR76:0826b",
+"kind": "code",
+"jp": "%sを極めた！"
+},
+{
+"id": "SSCR76:082f2",
+"kind": "code",
+"jp": "%sをあみ出した！"
+},
+{
+"id": "SSCR76:083e5",
+"kind": "code",
+"jp": "技を封じられている。"
+},
+{
+"id": "SSCR76:0849a",
+"kind": "code",
+"jp": "今は使えない。"
+},
+{
+"id": "SSCR76:084ce",
+"kind": "code",
+"jp": "気力が足りない。"
+},
+{
+"id": "SSCR76:085d8",
+"kind": "code",
+"jp": "%sを極めた！"
+},
+{
+"id": "SSCR76:0865f",
+"kind": "code",
+"jp": "%sをあみ出した！"
+},
+{
+"id": "SSCR76:086d6",
+"kind": "dbg",
+"jp": "効果はまだ"
+},
+{
+"id": "SSCR76:08c6e",
+"kind": "set",
+"jp": "%sを"
+},
+{
+"id": "SSCR76:08d63",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR76:08d6e",
+"kind": "code",
+"jp": "呪われていて 書き込むことができない！"
+},
+{
+"id": "SSCR76:08dd8",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR76:08de3",
+"kind": "code",
+"jp": "なにを書くか思い浮かばなかった。"
+},
+{
+"id": "SSCR76:08e54",
+"kind": "code",
+"jp": "手が壺に はまっていて ふでを 持てない!"
+},
+{
+"id": "SSCR76:091a0",
+"kind": "fmt",
+"jp": "どちらの腕輪とつけかえますか？"
+},
+{
+"id": "SSCR76:0931c",
+"kind": "fmt",
+"jp": "白紙にかく"
+},
+{
+"id": "SSCR76:095e4",
+"kind": "fmt",
+"jp": "本当にすててもよろしいですか？"
+},
+{
+"id": "SSCR76:09626",
+"kind": "menu",
+"jp": "はい"
+},
+{
+"id": "SSCR76:09632",
+"kind": "menu",
+"jp": "いいえ"
+},
+{
+"id": "SSCR76:0a790",
+"kind": "raw",
+"jp": "どれを撃ちますか？",
+"max": 18
+},
+{
+"id": "SSCR76:0a7a3",
+"kind": "raw",
+"jp": "どれを投げますか？",
+"max": 18
+},
+{
+"id": "SSCR76:0a7b6",
+"kind": "raw",
+"jp": "どれを識別しますか？",
+"max": 20
+},
+{
+"id": "SSCR76:0a7cb",
+"kind": "raw",
+"jp": "どれを食べますか？",
+"max": 18
+},
+{
+"id": "SSCR76:0b698",
+"kind": "code",
+"jp": "%sのＨＰが %d回復した。"
+},
+{
+"id": "SSCR76:0b76c",
+"kind": "code",
+"jp": "%sのＨＰが 全回復した。"
+},
+{
+"id": "SSCR76:0b7e2",
+"kind": "code",
+"jp": "%sのちからが 回復した。"
+},
+{
+"id": "SSCR76:0b98b",
+"kind": "code",
+"jp": "持っていたアイテムの呪いが解けた！！"
+},
+{
+"id": "SSCR76:0ba53",
+"kind": "code",
+"jp": "これは %sに"
+},
+{
+"id": "SSCR76:0ba65",
+"kind": "code",
+"jp": "まちがいない!"
+},
+{
+"id": "SSCR76:0bab8",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR76:0bae5",
+"kind": "code",
+"jp": "%sだった。"
+},
+{
+"id": "SSCR76:0bbd3",
+"kind": "code",
+"jp": "%sは こわせなかった。"
+},
+{
+"id": "SSCR76:0bc06",
+"kind": "code",
+"jp": "%sを こわした！！"
+},
+{
+"id": "SSCR76:0bc55",
+"kind": "code",
+"jp": "ワナを発見できなかった。"
+},
+{
+"id": "SSCR76:0bcb4",
+"kind": "code",
+"jp": "飛ぶことができなかった。"
+},
+{
+"id": "SSCR76:0bf0a",
+"kind": "code",
+"jp": "%sから"
+},
+{
+"id": "SSCR76:0bf41",
+"kind": "code",
+"jp": "なにも盗めなかった。"
+},
+{
+"id": "SSCR76:0bf7e",
+"kind": "code",
+"jp": "%sを 盗んだ！"
+},
+{
+"id": "SSCR76:0c187",
+"kind": "code",
+"jp": "お金が足りない!"
+},
+{
+"id": "SSCR76:0c222",
+"kind": "code",
+"jp": "なげることができない!"
+},
+{
+"id": "SSCR76:0c463",
+"kind": "code",
+"jp": "しかし 不思議な力にかき消された！"
+},
+{
+"id": "SSCR76:0c62a",
+"kind": "code",
+"jp": "だだこねた！"
+},
+{
+"id": "SSCR76:0c775",
+"kind": "code",
+"jp": "燃える物がなかった。"
+},
+{
+"id": "SSCR76:0c7d9",
+"kind": "code",
+"jp": "しけって火が付かなかった。"
+},
+{
+"id": "SSCR76:0ce3a",
+"kind": "code",
+"jp": "しかし火は付かなかった。"
+},
+{
+"id": "SSCR76:0cf16",
+"kind": "code",
+"jp": "%sの状態が 回復した。"
+},
+{
+"id": "SSCR76:0d2f9",
+"kind": "code",
+"jp": "%sを 眠らせた！"
+},
+{
+"id": "SSCR76:0d4bb",
+"kind": "code",
+"jp": "%sは 足が 速くなった！"
+},
+{
+"id": "SSCR76:0d7cb",
+"kind": "code",
+"jp": "静かに身構えた。"
+},
+{
+"id": "SSCR76:0de2b",
+"kind": "code",
+"jp": "ここでは 投げられない。"
+}
+]

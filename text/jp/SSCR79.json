@@ -1,0 +1,794 @@
+[
+{
+"id": "SSCR79:0025a",
+"kind": "raw",
+"jp": "固定マップ",
+"max": 10
+},
+{
+"id": "SSCR79:00265",
+"kind": "raw",
+"jp": "シャッフルダンジョン",
+"max": 20
+},
+{
+"id": "SSCR79:0027a",
+"kind": "raw",
+"jp": "ランダムダンジョン",
+"max": 18
+},
+{
+"id": "SSCR79:0030b",
+"kind": "raw",
+"jp": "イベント",
+"max": 8
+},
+{
+"id": "SSCR79:00314",
+"kind": "raw",
+"jp": "ボスフロア",
+"max": 10
+},
+{
+"id": "SSCR79:0031f",
+"kind": "raw",
+"jp": "十六夜の里",
+"max": 10
+},
+{
+"id": "SSCR79:0032a",
+"kind": "raw",
+"jp": "マタギの村",
+"max": 10
+},
+{
+"id": "SSCR79:00335",
+"kind": "raw",
+"jp": "根来神社",
+"max": 8
+},
+{
+"id": "SSCR79:0033e",
+"kind": "raw",
+"jp": "鋼賀村",
+"max": 6
+},
+{
+"id": "SSCR79:00345",
+"kind": "raw",
+"jp": "鋼賀村夜",
+"max": 8
+},
+{
+"id": "SSCR79:0034e",
+"kind": "raw",
+"jp": "妖怪村",
+"max": 6
+},
+{
+"id": "SSCR79:00355",
+"kind": "raw",
+"jp": "十六夜の里夜",
+"max": 12
+},
+{
+"id": "SSCR79:00362",
+"kind": "raw",
+"jp": "八神楽の里",
+"max": 10
+},
+{
+"id": "SSCR79:0036d",
+"kind": "raw",
+"jp": "六明の集落",
+"max": 10
+},
+{
+"id": "SSCR79:00378",
+"kind": "raw",
+"jp": "四冥の浜",
+"max": 8
+},
+{
+"id": "SSCR79:00381",
+"kind": "raw",
+"jp": "ニ古玉村",
+"max": 8
+},
+{
+"id": "SSCR79:0038a",
+"kind": "raw",
+"jp": "五穀谷",
+"max": 6
+},
+{
+"id": "SSCR79:00391",
+"kind": "raw",
+"jp": "ゲンノウ村",
+"max": 10
+},
+{
+"id": "SSCR79:0039c",
+"kind": "raw",
+"jp": "一銅村",
+"max": 6
+},
+{
+"id": "SSCR79:003a3",
+"kind": "raw",
+"jp": "七天京",
+"max": 6
+},
+{
+"id": "SSCR79:003aa",
+"kind": "raw",
+"jp": "三婆砦",
+"max": 6
+},
+{
+"id": "SSCR79:003b1",
+"kind": "raw",
+"jp": "黄泉路街道",
+"max": 10
+},
+{
+"id": "SSCR79:003bc",
+"kind": "raw",
+"jp": "その他",
+"max": 6
+},
+{
+"id": "SSCR79:003c3",
+"kind": "raw",
+"jp": "十六夜の水田",
+"max": 12
+},
+{
+"id": "SSCR79:003d0",
+"kind": "raw",
+"jp": "コダマ峠",
+"max": 8
+},
+{
+"id": "SSCR79:003d9",
+"kind": "raw",
+"jp": "天輪の樹海",
+"max": 10
+},
+{
+"id": "SSCR79:003e4",
+"kind": "raw",
+"jp": "白神沼",
+"max": 6
+},
+{
+"id": "SSCR79:003eb",
+"kind": "raw",
+"jp": "忍者屋敷",
+"max": 8
+},
+{
+"id": "SSCR79:003f4",
+"kind": "raw",
+"jp": "水竜の背骨",
+"max": 10
+},
+{
+"id": "SSCR79:003ff",
+"kind": "raw",
+"jp": "メイオウラン",
+"max": 12
+},
+{
+"id": "SSCR79:0040c",
+"kind": "raw",
+"jp": "青首霊園",
+"max": 8
+},
+{
+"id": "SSCR79:00415",
+"kind": "raw",
+"jp": "海底洞窟",
+"max": 8
+},
+{
+"id": "SSCR79:0041e",
+"kind": "raw",
+"jp": "古代遺跡",
+"max": 8
+},
+{
+"id": "SSCR79:00427",
+"kind": "raw",
+"jp": "テストマップ",
+"max": 12
+},
+{
+"id": "SSCR79:00434",
+"kind": "raw",
+"jp": "ランダムマップ",
+"max": 14
+},
+{
+"id": "SSCR79:00ed8",
+"kind": "raw",
+"jp": "不明",
+"max": 4
+},
+{
+"id": "SSCR79:0262d",
+"kind": "raw",
+"jp": "十六夜の里",
+"max": 10
+},
+{
+"id": "SSCR79:02638",
+"kind": "raw",
+"jp": "十六夜の水田",
+"max": 12
+},
+{
+"id": "SSCR79:02645",
+"kind": "raw",
+"jp": "コダマ峠",
+"max": 8
+},
+{
+"id": "SSCR79:0264e",
+"kind": "raw",
+"jp": "マタギ村",
+"max": 8
+},
+{
+"id": "SSCR79:02657",
+"kind": "raw",
+"jp": "天狗の風穴",
+"max": 10
+},
+{
+"id": "SSCR79:02662",
+"kind": "raw",
+"jp": "闇雲坑道",
+"max": 8
+},
+{
+"id": "SSCR79:0266b",
+"kind": "raw",
+"jp": "根来神社",
+"max": 8
+},
+{
+"id": "SSCR79:02674",
+"kind": "raw",
+"jp": "天輪の樹海",
+"max": 10
+},
+{
+"id": "SSCR79:0267f",
+"kind": "raw",
+"jp": "白神沼",
+"max": 6
+},
+{
+"id": "SSCR79:02686",
+"kind": "raw",
+"jp": "地王の岩場",
+"max": 10
+},
+{
+"id": "SSCR79:02691",
+"kind": "raw",
+"jp": "鋼賀村",
+"max": 6
+},
+{
+"id": "SSCR79:02698",
+"kind": "raw",
+"jp": "忍者屋敷",
+"max": 8
+},
+{
+"id": "SSCR79:026a1",
+"kind": "raw",
+"jp": "ヒスイ洞窟",
+"max": 10
+},
+{
+"id": "SSCR79:026ac",
+"kind": "raw",
+"jp": "鬼目古墳",
+"max": 8
+},
+{
+"id": "SSCR79:026b5",
+"kind": "raw",
+"jp": "炎竜の牙",
+"max": 8
+},
+{
+"id": "SSCR79:026be",
+"kind": "raw",
+"jp": "妖怪村",
+"max": 6
+},
+{
+"id": "SSCR79:026c5",
+"kind": "raw",
+"jp": "水竜の背骨",
+"max": 10
+},
+{
+"id": "SSCR79:026d0",
+"kind": "raw",
+"jp": "メイオウラン",
+"max": 12
+},
+{
+"id": "SSCR79:026dd",
+"kind": "raw",
+"jp": "十六夜の水田南部",
+"max": 16
+},
+{
+"id": "SSCR79:026ee",
+"kind": "raw",
+"jp": "天輪の樹海東部",
+"max": 14
+},
+{
+"id": "SSCR79:026fd",
+"kind": "raw",
+"jp": "森神の地下道",
+"max": 12
+},
+{
+"id": "SSCR79:0270a",
+"kind": "raw",
+"jp": "白神沼東部",
+"max": 10
+},
+{
+"id": "SSCR79:02715",
+"kind": "raw",
+"jp": "フイゴ銅山",
+"max": 10
+},
+{
+"id": "SSCR79:02720",
+"kind": "raw",
+"jp": "ホウライの岩屋",
+"max": 14
+},
+{
+"id": "SSCR79:0272f",
+"kind": "raw",
+"jp": "ホウライ山",
+"max": 10
+},
+{
+"id": "SSCR79:0273a",
+"kind": "raw",
+"jp": "メイオウラン頂上",
+"max": 16
+},
+{
+"id": "SSCR79:0274b",
+"kind": "raw",
+"jp": "鋼賀城",
+"max": 6
+},
+{
+"id": "SSCR79:02752",
+"kind": "raw",
+"jp": "鋼賀城天守閣",
+"max": 12
+},
+{
+"id": "SSCR79:0275f",
+"kind": "raw",
+"jp": "石の砦跡",
+"max": 8
+},
+{
+"id": "SSCR79:02768",
+"kind": "raw",
+"jp": "一銅村",
+"max": 6
+},
+{
+"id": "SSCR79:0276f",
+"kind": "raw",
+"jp": "ニ古玉村",
+"max": 8
+},
+{
+"id": "SSCR79:02778",
+"kind": "raw",
+"jp": "三婆砦",
+"max": 6
+},
+{
+"id": "SSCR79:0277f",
+"kind": "raw",
+"jp": "四冥の浜",
+"max": 8
+},
+{
+"id": "SSCR79:02788",
+"kind": "raw",
+"jp": "五穀谷",
+"max": 6
+},
+{
+"id": "SSCR79:0278f",
+"kind": "raw",
+"jp": "六明の集落",
+"max": 10
+},
+{
+"id": "SSCR79:0279a",
+"kind": "raw",
+"jp": "七天京",
+"max": 6
+},
+{
+"id": "SSCR79:027a1",
+"kind": "raw",
+"jp": "八神楽の森",
+"max": 10
+},
+{
+"id": "SSCR79:027ac",
+"kind": "raw",
+"jp": "ゲンノウ村",
+"max": 10
+},
+{
+"id": "SSCR79:027b7",
+"kind": "raw",
+"jp": "黄泉路街道",
+"max": 10
+},
+{
+"id": "SSCR79:027c2",
+"kind": "raw",
+"jp": "祭器の間",
+"max": 8
+},
+{
+"id": "SSCR79:027cb",
+"kind": "raw",
+"jp": "ミヤコの旧水道",
+"max": 14
+},
+{
+"id": "SSCR79:027da",
+"kind": "raw",
+"jp": "マツリ参道",
+"max": 10
+},
+{
+"id": "SSCR79:027e5",
+"kind": "raw",
+"jp": "狐の小道",
+"max": 8
+},
+{
+"id": "SSCR79:027ee",
+"kind": "raw",
+"jp": "氷の細道",
+"max": 8
+},
+{
+"id": "SSCR79:027f7",
+"kind": "raw",
+"jp": "船着場",
+"max": 6
+},
+{
+"id": "SSCR79:027fe",
+"kind": "raw",
+"jp": "姫守大池",
+"max": 8
+},
+{
+"id": "SSCR79:02807",
+"kind": "raw",
+"jp": "風の田園",
+"max": 8
+},
+{
+"id": "SSCR79:02810",
+"kind": "raw",
+"jp": "忘れじの墓場",
+"max": 12
+},
+{
+"id": "SSCR79:0281d",
+"kind": "raw",
+"jp": "九尾の滝",
+"max": 8
+},
+{
+"id": "SSCR79:02826",
+"kind": "raw",
+"jp": "ミソギの沢",
+"max": 10
+},
+{
+"id": "SSCR79:02831",
+"kind": "raw",
+"jp": "埋もれたる城",
+"max": 12
+},
+{
+"id": "SSCR79:0283e",
+"kind": "raw",
+"jp": "狛犬の森",
+"max": 8
+},
+{
+"id": "SSCR79:02847",
+"kind": "raw",
+"jp": "骨壺ヶ原",
+"max": 8
+},
+{
+"id": "SSCR79:02850",
+"kind": "raw",
+"jp": "風鈴の林",
+"max": 8
+},
+{
+"id": "SSCR79:02859",
+"kind": "raw",
+"jp": "ツマビキ山麓",
+"max": 12
+},
+{
+"id": "SSCR79:02866",
+"kind": "raw",
+"jp": "コブシ岩窟",
+"max": 10
+},
+{
+"id": "SSCR79:02871",
+"kind": "raw",
+"jp": "磐石の洞窟",
+"max": 10
+},
+{
+"id": "SSCR79:0287c",
+"kind": "raw",
+"jp": "カスミの洞",
+"max": 10
+},
+{
+"id": "SSCR79:02887",
+"kind": "raw",
+"jp": "古王の墳墓",
+"max": 10
+},
+{
+"id": "SSCR79:02892",
+"kind": "raw",
+"jp": "青首霊園",
+"max": 8
+},
+{
+"id": "SSCR79:0289b",
+"kind": "raw",
+"jp": "クジャク空洞",
+"max": 12
+},
+{
+"id": "SSCR79:028a8",
+"kind": "raw",
+"jp": "隠者の抜け穴",
+"max": 12
+},
+{
+"id": "SSCR79:028b5",
+"kind": "raw",
+"jp": "福寿水源",
+"max": 8
+},
+{
+"id": "SSCR79:028be",
+"kind": "raw",
+"jp": "小さな峠",
+"max": 8
+},
+{
+"id": "SSCR79:028c7",
+"kind": "raw",
+"jp": "ムジナヶ丘",
+"max": 10
+},
+{
+"id": "SSCR79:028d2",
+"kind": "raw",
+"jp": "陽炎村跡地",
+"max": 10
+},
+{
+"id": "SSCR79:028dd",
+"kind": "raw",
+"jp": "墨屋鉱山",
+"max": 8
+},
+{
+"id": "SSCR79:028e6",
+"kind": "raw",
+"jp": "名もなき遺跡",
+"max": 12
+},
+{
+"id": "SSCR79:028f3",
+"kind": "raw",
+"jp": "巨人の心臓",
+"max": 10
+},
+{
+"id": "SSCR79:028fe",
+"kind": "raw",
+"jp": "化石の森",
+"max": 8
+},
+{
+"id": "SSCR79:02907",
+"kind": "raw",
+"jp": "ムスビの米倉",
+"max": 12
+},
+{
+"id": "SSCR79:02914",
+"kind": "raw",
+"jp": "西の廃鉱",
+"max": 8
+},
+{
+"id": "SSCR79:0291d",
+"kind": "raw",
+"jp": "火種の堀",
+"max": 8
+},
+{
+"id": "SSCR79:02926",
+"kind": "raw",
+"jp": "オボロ貯水池",
+"max": 12
+},
+{
+"id": "SSCR79:02933",
+"kind": "raw",
+"jp": "獣のネグラ",
+"max": 10
+},
+{
+"id": "SSCR79:0293e",
+"kind": "raw",
+"jp": "水底の迷宮",
+"max": 10
+},
+{
+"id": "SSCR79:02949",
+"kind": "raw",
+"jp": "オソロシヶ淵",
+"max": 12
+},
+{
+"id": "SSCR79:02956",
+"kind": "raw",
+"jp": "千年氷壁",
+"max": 8
+},
+{
+"id": "SSCR79:0295f",
+"kind": "raw",
+"jp": "月読川",
+"max": 6
+},
+{
+"id": "SSCR79:029c2",
+"kind": "raw",
+"jp": "斎戒の間",
+"max": 8
+},
+{
+"id": "SSCR79:029cb",
+"kind": "raw",
+"jp": "白神沼中州",
+"max": 10
+},
+{
+"id": "SSCR79:029d6",
+"kind": "raw",
+"jp": "苔神の塚",
+"max": 8
+},
+{
+"id": "SSCR79:029df",
+"kind": "raw",
+"jp": "星華の大筒",
+"max": 10
+},
+{
+"id": "SSCR79:029ea",
+"kind": "raw",
+"jp": "星華の間",
+"max": 8
+},
+{
+"id": "SSCR79:029f3",
+"kind": "raw",
+"jp": "白蛇島",
+"max": 6
+},
+{
+"id": "SSCR79:029fa",
+"kind": "raw",
+"jp": "蛇頭山",
+"max": 6
+},
+{
+"id": "SSCR79:02a01",
+"kind": "raw",
+"jp": "天守閣",
+"max": 6
+},
+{
+"id": "SSCR79:02a08",
+"kind": "raw",
+"jp": "鋼賀の隠し穴",
+"max": 12
+},
+{
+"id": "SSCR79:02a15",
+"kind": "raw",
+"jp": "リーバの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a22",
+"kind": "raw",
+"jp": "クロンの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a2f",
+"kind": "raw",
+"jp": "カカ・ルーの試練",
+"max": 16
+},
+{
+"id": "SSCR79:02a40",
+"kind": "raw",
+"jp": "ブフーの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a4d",
+"kind": "raw",
+"jp": "サカイの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a5a",
+"kind": "raw",
+"jp": "ギトーの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a67",
+"kind": "raw",
+"jp": "ムラドの試練",
+"max": 12
+},
+{
+"id": "SSCR79:02a74",
+"kind": "raw",
+"jp": "ドラスの試練",
+"max": 12
+}
+]

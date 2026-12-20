@@ -1,0 +1,1333 @@
+[
+{
+"id": "SSCR02:034a5",
+"kind": "code",
+"jp": "%sは ようすを見ている。"
+},
+{
+"id": "SSCR02:035f7",
+"kind": "code",
+"jp": "しかし なにも ぬすまれなかった。"
+},
+{
+"id": "SSCR02:03774",
+"kind": "code",
+"jp": "%sは %dギタン盗んだ！"
+},
+{
+"id": "SSCR02:037be",
+"kind": "code",
+"jp": "%sは %dギタン盗んだ！"
+},
+{
+"id": "SSCR02:03a9c",
+"kind": "code",
+"jp": "%sは %ldギタン盗んだ！"
+},
+{
+"id": "SSCR02:03ae7",
+"kind": "code",
+"jp": "%sは %ldギタン盗んだ！"
+},
+{
+"id": "SSCR02:03e0b",
+"kind": "code",
+"jp": "%sは ようすを見ている。"
+},
+{
+"id": "SSCR02:04110",
+"kind": "code",
+"jp": "%sは %ldギタンぬすんだ！"
+},
+{
+"id": "SSCR02:04181",
+"kind": "code",
+"jp": "%sは %ldギタンぬすんだ！"
+},
+{
+"id": "SSCR02:0428a",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:04293",
+"kind": "code",
+"jp": "%ld ギタンを ひろった！"
+},
+{
+"id": "SSCR02:0440e",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:04417",
+"kind": "code",
+"jp": "%ld ギタンを ひろった！"
+},
+{
+"id": "SSCR02:0467d",
+"kind": "code",
+"jp": "%sは くねくねダンスをした！"
+},
+{
+"id": "SSCR02:04705",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:04a52",
+"kind": "code",
+"jp": "%sの めだまが ひかった！"
+},
+{
+"id": "SSCR02:04b18",
+"kind": "code",
+"jp": "しかし 効果がなかった！"
+},
+{
+"id": "SSCR02:04b62",
+"kind": "code",
+"jp": "%sは 混乱した！"
+},
+{
+"id": "SSCR02:04f11",
+"kind": "code",
+"jp": "%sは モンスターを よびだした！"
+},
+{
+"id": "SSCR02:05876",
+"kind": "code",
+"jp": "石は %sに 当たった！"
+},
+{
+"id": "SSCR02:058c0",
+"kind": "code",
+"jp": "%sは 石を よけた！"
+},
+{
+"id": "SSCR02:05e08",
+"kind": "code",
+"jp": "炎の息が %sを 焦がす！"
+},
+{
+"id": "SSCR02:0637c",
+"kind": "code",
+"jp": "%sは ようすを見ている。"
+},
+{
+"id": "SSCR02:066b0",
+"kind": "code",
+"jp": "しかし なにも ぬすまれなかった。"
+},
+{
+"id": "SSCR02:06752",
+"kind": "code",
+"jp": "しかし なにも ぬすめなかった。"
+},
+{
+"id": "SSCR02:06816",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:06840",
+"kind": "code",
+"jp": "%sを盗んだ！"
+},
+{
+"id": "SSCR02:07008",
+"kind": "code",
+"jp": "%sを おいた。"
+},
+{
+"id": "SSCR02:0703d",
+"kind": "code",
+"jp": "ここには おけない。"
+},
+{
+"id": "SSCR02:0714b",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:07161",
+"kind": "code",
+"jp": "%sを盗んだ。"
+},
+{
+"id": "SSCR02:08079",
+"kind": "code",
+"jp": "%sは クサイいきを はいた！"
+},
+{
+"id": "SSCR02:08121",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0812c",
+"kind": "code",
+"jp": "大きなおにぎりに なってしまった！"
+},
+{
+"id": "SSCR02:0826f",
+"kind": "code",
+"jp": "%sは クサイいきを はいた！"
+},
+{
+"id": "SSCR02:0846b",
+"kind": "code",
+"jp": "%sは %sを"
+},
+{
+"id": "SSCR02:0847d",
+"kind": "code",
+"jp": "のどに つまらせた！"
+},
+{
+"id": "SSCR02:088e5",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:088f0",
+"kind": "code",
+"jp": "%sに 当たった！"
+},
+{
+"id": "SSCR02:08ea3",
+"kind": "code",
+"jp": "%sは 外れた。"
+},
+{
+"id": "SSCR02:098cc",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:098de",
+"kind": "code",
+"jp": "%sに乗り移った！"
+},
+{
+"id": "SSCR02:09e7c",
+"kind": "code",
+"jp": "%sは 呪いの呪文を 唱えた！"
+},
+{
+"id": "SSCR02:09efc",
+"kind": "code",
+"jp": "しかし 効果がなかった！"
+},
+{
+"id": "SSCR02:09f47",
+"kind": "code",
+"jp": "%sは 我を失った！"
+},
+{
+"id": "SSCR02:09fb7",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:0a06c",
+"kind": "code",
+"jp": "%sは 呪われた！"
+},
+{
+"id": "SSCR02:0a0cc",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:0ab17",
+"kind": "code",
+"jp": "%sの ハラヘリー♪"
+},
+{
+"id": "SSCR02:0abba",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0abc3",
+"kind": "code",
+"jp": "はらがへって ＨＰが へった！"
+},
+{
+"id": "SSCR02:0acae",
+"kind": "code",
+"jp": "満腹度が%d％に なってしまった！"
+},
+{
+"id": "SSCR02:0acff",
+"kind": "code",
+"jp": "最大満腹度が%d％に なってしまった！"
+},
+{
+"id": "SSCR02:0ad3e",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:0b0cb",
+"kind": "code",
+"jp": "%sは 腐った液を 吐いた！"
+},
+{
+"id": "SSCR02:0b1b0",
+"kind": "code",
+"jp": "しかし 効果がなかった。"
+},
+{
+"id": "SSCR02:0b1d6",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:0b26b",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b274",
+"kind": "code",
+"jp": "防御力が ちょびっと下がった！"
+},
+{
+"id": "SSCR02:0b2aa",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b2b3",
+"kind": "code",
+"jp": "防御力が 少し下がった！"
+},
+{
+"id": "SSCR02:0b2d9",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b2e2",
+"kind": "code",
+"jp": "防御力が ちょー下がった！"
+},
+{
+"id": "SSCR02:0b4de",
+"kind": "code",
+"jp": "%sは 腐った液を 吐いた！"
+},
+{
+"id": "SSCR02:0b5c6",
+"kind": "code",
+"jp": "しかし 効果がなかった。"
+},
+{
+"id": "SSCR02:0b5ec",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:0b661",
+"kind": "code",
+"jp": "%sの "
+},
+{
+"id": "SSCR02:0b66b",
+"kind": "code",
+"jp": "印が ひとつ 消えてしまった！ "
+},
+{
+"id": "SSCR02:0b6fc",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b705",
+"kind": "code",
+"jp": "とくぎが 使えなくなった！"
+},
+{
+"id": "SSCR02:0b7af",
+"kind": "code",
+"jp": "%sの"
+},
+{
+"id": "SSCR02:0b7b8",
+"kind": "code",
+"jp": "メッキが はがれてしまった！"
+},
+{
+"id": "SSCR02:0b89f",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b8bb",
+"kind": "code",
+"jp": "くさって 弱くなってしまった。"
+},
+{
+"id": "SSCR02:0b8de",
+"kind": "code",
+"jp": "さびて 弱くなってしまった！"
+},
+{
+"id": "SSCR02:0b953",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:0b990",
+"kind": "code",
+"jp": "メッキされているので へいきだった！"
+},
+{
+"id": "SSCR02:0b9b9",
+"kind": "code",
+"jp": "なんともなかった！"
+},
+{
+"id": "SSCR02:0bddc",
+"kind": "code",
+"jp": "%sは 爆発した！"
+},
+{
+"id": "SSCR02:0c12a",
+"kind": "code",
+"jp": "%sは ろう電した！"
+},
+{
+"id": "SSCR02:0c3d3",
+"kind": "code",
+"jp": "%sは 燃えた！"
+},
+{
+"id": "SSCR02:0cc44",
+"kind": "code",
+"jp": "%sは 突進した！"
+},
+{
+"id": "SSCR02:0d32a",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:0d45a",
+"kind": "code",
+"jp": "%sは 外れた！"
+},
+{
+"id": "SSCR02:0d4f1",
+"kind": "code",
+"jp": "なんと！ %sが"
+},
+{
+"id": "SSCR02:0d523",
+"kind": "code",
+"jp": "%sの中に 入ってしまった!"
+},
+{
+"id": "SSCR02:0d5fa",
+"kind": "code",
+"jp": "%sは おもわず"
+},
+{
+"id": "SSCR02:0d619",
+"kind": "code",
+"jp": "%sを とってしまった！"
+},
+{
+"id": "SSCR02:0d63e",
+"kind": "code",
+"jp": "なんと！"
+},
+{
+"id": "SSCR02:0d64d",
+"kind": "code",
+"jp": "%sは 呪われていた！"
+},
+{
+"id": "SSCR02:0e846",
+"kind": "dbg",
+"jp": "シレンを消している"
+},
+{
+"id": "SSCR02:0f32c",
+"kind": "dbg",
+"jp": "呼ばれるはずの無いエントリ"
+},
+{
+"id": "SSCR02:0f677",
+"kind": "code",
+"jp": "%sの よくきき効果が無くなった。"
+},
+{
+"id": "SSCR02:0f7bf",
+"kind": "code",
+"jp": "%sは 目が覚めた！"
+},
+{
+"id": "SSCR02:0f7d8",
+"kind": "code",
+"jp": "……眠くて何もできない。"
+},
+{
+"id": "SSCR02:111ec",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:111f5",
+"kind": "code",
+"jp": "無敵ではなくなった。"
+},
+{
+"id": "SSCR02:113d9",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:113e4",
+"kind": "code",
+"jp": "おにぎりに なってしまった！"
+},
+{
+"id": "SSCR02:114c3",
+"kind": "code",
+"jp": "%sは 元に戻った！"
+},
+{
+"id": "SSCR02:11648",
+"kind": "code",
+"jp": "%sの"
+},
+{
+"id": "SSCR02:11651",
+"kind": "code",
+"jp": "死の呪いが解けた！"
+},
+{
+"id": "SSCR02:11669",
+"kind": "code",
+"jp": "%sの 死の呪いが解けた！"
+},
+{
+"id": "SSCR02:11763",
+"kind": "code",
+"jp": "%sは足が速くなった！"
+},
+{
+"id": "SSCR02:1177f",
+"kind": "code",
+"jp": "%sは足が遅くなった！"
+},
+{
+"id": "SSCR02:11875",
+"kind": "dbg",
+"jp": "%s 行動力 -%d"
+},
+{
+"id": "SSCR02:11958",
+"kind": "raw",
+"jp": "なにものか",
+"max": 10
+},
+{
+"id": "SSCR02:1224f",
+"kind": "code",
+"jp": "{0103}錢$"
+},
+{
+"id": "SSCR02:14b54",
+"kind": "code",
+"jp": "復活回路が作動した！"
+},
+{
+"id": "SSCR02:14b90",
+"kind": "code",
+"jp": "%sは 復活した！"
+},
+{
+"id": "SSCR02:14bad",
+"kind": "code",
+"jp": "復活回路は壊れてしまった！"
+},
+{
+"id": "SSCR02:15446",
+"kind": "code",
+"jp": "%sは レベルが上がって"
+},
+{
+"id": "SSCR02:15465",
+"kind": "code",
+"jp": "%sは レベルが下がって"
+},
+{
+"id": "SSCR02:15498",
+"kind": "code",
+"jp": "%sになった！"
+},
+{
+"id": "SSCR02:15504",
+"kind": "code",
+"jp": "%sは \\r成長して少し強くなった！"
+},
+{
+"id": "SSCR02:15544",
+"kind": "code",
+"jp": "%sは \\rこれ以上成長できないようだ。"
+},
+{
+"id": "SSCR02:1556f",
+"kind": "code",
+"jp": "%sは \\r退化して少し弱くなった！"
+},
+{
+"id": "SSCR02:19cc5",
+"kind": "code",
+"jp": "%sは 爆発した！"
+},
+{
+"id": "SSCR02:1ab6d",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1ab76",
+"kind": "code",
+"jp": "%sを 跳ね返した!"
+},
+{
+"id": "SSCR02:1ac75",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1ac80",
+"kind": "code",
+"jp": "%sに 当たった!"
+},
+{
+"id": "SSCR02:1bd8e",
+"kind": "dbg",
+"jp": "EN_ChkCanBirthは時代遅れ"
+},
+{
+"id": "SSCR02:1be39",
+"kind": "code",
+"jp": "しかし 効果がなかった。"
+},
+{
+"id": "SSCR02:1be8e",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1be97",
+"kind": "code",
+"jp": "とくぎが 使えなくなった！"
+},
+{
+"id": "SSCR02:1bf0a",
+"kind": "code",
+"jp": "%sは 少し 弱くなった！"
+},
+{
+"id": "SSCR02:1bf82",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1bf8b",
+"kind": "code",
+"jp": "少し 元気になった！"
+},
+{
+"id": "SSCR02:1bfe3",
+"kind": "code",
+"jp": "%sは 消火された！"
+},
+{
+"id": "SSCR02:1d0dc",
+"kind": "code",
+"jp": "%sは 魔法を 跳ね返した！"
+},
+{
+"id": "SSCR02:1d168",
+"kind": "code",
+"jp": "%sには 効かなかった！"
+},
+{
+"id": "SSCR02:1d5ee",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1d608",
+"kind": "code",
+"jp": "投げられずにすんだ！"
+},
+{
+"id": "SSCR02:1d622",
+"kind": "code",
+"jp": "投げられない！"
+},
+{
+"id": "SSCR02:1d7d6",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1d7e8",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:1db45",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1db57",
+"kind": "code",
+"jp": "%sに 当たった！"
+},
+{
+"id": "SSCR02:1e1b2",
+"kind": "code",
+"jp": "%sは ベロベロなめた！"
+},
+{
+"id": "SSCR02:1e2ed",
+"kind": "code",
+"jp": "%sは 少し 弱くなった！"
+},
+{
+"id": "SSCR02:1e312",
+"kind": "code",
+"jp": "%sは マジで 弱くなった！"
+},
+{
+"id": "SSCR02:1e339",
+"kind": "code",
+"jp": "%sは ちょー 弱くなった！"
+},
+{
+"id": "SSCR02:1e360",
+"kind": "code",
+"jp": "%sは かなり 弱くなった！"
+},
+{
+"id": "SSCR02:1e3f0",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:1e46b",
+"kind": "code",
+"jp": "ちからが %dポイント下がった。"
+},
+{
+"id": "SSCR02:1e538",
+"kind": "code",
+"jp": "ちからの最大値が %dポイント下がった。"
+},
+{
+"id": "SSCR02:1e5fe",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1e609",
+"kind": "code",
+"jp": "%sに 当たった！"
+},
+{
+"id": "SSCR02:1ed23",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:1ed39",
+"kind": "code",
+"jp": "%sを はじかれた"
+},
+{
+"id": "SSCR02:1ede3",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:1f17b",
+"kind": "code",
+"jp": "%sは ビームを 吐いた！"
+},
+{
+"id": "SSCR02:1f4bc",
+"kind": "code",
+"jp": "%sは 死の呪いを かけた！"
+},
+{
+"id": "SSCR02:1f5da",
+"kind": "code",
+"jp": "しかし 効果が なかった！"
+},
+{
+"id": "SSCR02:1f6be",
+"kind": "code",
+"jp": "%sは あと%dターンの命！"
+},
+{
+"id": "SSCR02:1fa3e",
+"kind": "code",
+"jp": "%sは いのりを こめた！"
+},
+{
+"id": "SSCR02:1fb66",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:1fbb5",
+"kind": "code",
+"jp": "%sは 具合がわるくなった！"
+},
+{
+"id": "SSCR02:20109",
+"kind": "code",
+"jp": "しかし なにも 吸い込まれなかった。"
+},
+{
+"id": "SSCR02:201cc",
+"kind": "code",
+"jp": "しかし なにも 吸い込めなかった。"
+},
+{
+"id": "SSCR02:20291",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:202a7",
+"kind": "code",
+"jp": "%sを 吸った！"
+},
+{
+"id": "SSCR02:2060e",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:20631",
+"kind": "code",
+"jp": "%sを 食べた！"
+},
+{
+"id": "SSCR02:20653",
+"kind": "code",
+"jp": "%sを 食べた！"
+},
+{
+"id": "SSCR02:20c99",
+"kind": "code",
+"jp": "%sの 目潰し 攻撃！"
+},
+{
+"id": "SSCR02:2114e",
+"kind": "code",
+"jp": "%sの ベロよせ！"
+},
+{
+"id": "SSCR02:21255",
+"kind": "code",
+"jp": "しかし なんともなかった！"
+},
+{
+"id": "SSCR02:217ec",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2185d",
+"kind": "code",
+"jp": "%sに とりついた！"
+},
+{
+"id": "SSCR02:21893",
+"kind": "code",
+"jp": "%sに とりついた！"
+},
+{
+"id": "SSCR02:2296c",
+"kind": "code",
+"jp": "%sの 突風攻撃！ "
+},
+{
+"id": "SSCR02:23017",
+"kind": "code",
+"jp": "%sの クナイ駆け！"
+},
+{
+"id": "SSCR02:23c46",
+"kind": "code",
+"jp": "%sの ベロよせ！"
+},
+{
+"id": "SSCR02:23d01",
+"kind": "code",
+"jp": "しかし うごかせなかった！"
+},
+{
+"id": "SSCR02:23f5c",
+"kind": "code",
+"jp": "%sは %sを"
+},
+{
+"id": "SSCR02:23f6c",
+"kind": "code",
+"jp": "飲み込んだ！"
+},
+{
+"id": "SSCR02:2408a",
+"kind": "code",
+"jp": "%sは %sを"
+},
+{
+"id": "SSCR02:2409a",
+"kind": "code",
+"jp": "生んだ！"
+},
+{
+"id": "SSCR02:246ef",
+"kind": "code",
+"jp": "%sは 外れた！"
+},
+{
+"id": "SSCR02:24fc0",
+"kind": "code",
+"jp": "石は %sに 当たらなかった！"
+},
+{
+"id": "SSCR02:24fe2",
+"kind": "code",
+"jp": "石は %sに 当たった！"
+},
+{
+"id": "SSCR02:2518d",
+"kind": "code",
+"jp": "石は %sに 当たらなかった！"
+},
+{
+"id": "SSCR02:251af",
+"kind": "code",
+"jp": "石は %sに 当たった！"
+},
+{
+"id": "SSCR02:25743",
+"kind": "code",
+"jp": "炎の息が %sを 焦がす！"
+},
+{
+"id": "SSCR02:26afc",
+"kind": "code",
+"jp": "%sは 外れた。"
+},
+{
+"id": "SSCR02:26db7",
+"kind": "code",
+"jp": "%sは 頭に 血が上った！"
+},
+{
+"id": "SSCR02:270b2",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:270c4",
+"kind": "code",
+"jp": "%sに乗り移った！"
+},
+{
+"id": "SSCR02:27855",
+"kind": "code",
+"jp": "%sの ハラヘリー♪"
+},
+{
+"id": "SSCR02:278d6",
+"kind": "code",
+"jp": "%sの 満腹度を 下げた！"
+},
+{
+"id": "SSCR02:2797d",
+"kind": "code",
+"jp": "%sの"
+},
+{
+"id": "SSCR02:27990",
+"kind": "code",
+"jp": "満腹度は %d％になった。"
+},
+{
+"id": "SSCR02:279af",
+"kind": "code",
+"jp": "満腹度は もう上がらない。"
+},
+{
+"id": "SSCR02:27a4b",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:27a54",
+"kind": "code",
+"jp": "はらがへって ＨＰが へった！"
+},
+{
+"id": "SSCR02:27ed3",
+"kind": "code",
+"jp": "%sには ばけれない！"
+},
+{
+"id": "SSCR02:2871a",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:2889a",
+"kind": "code",
+"jp": "%sは 外れた！"
+},
+{
+"id": "SSCR02:28c88",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:28c91",
+"kind": "code",
+"jp": "投げられない！"
+},
+{
+"id": "SSCR02:28dbb",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:28dcd",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:2958e",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:295a0",
+"kind": "code",
+"jp": "%sを 回復させた！"
+},
+{
+"id": "SSCR02:29c1a",
+"kind": "code",
+"jp": "%sは 死の呪いを かけた！"
+},
+{
+"id": "SSCR02:29d14",
+"kind": "code",
+"jp": "しかし 効果が なかった！"
+},
+{
+"id": "SSCR02:29e21",
+"kind": "code",
+"jp": "%sは あと%dターンの命！"
+},
+{
+"id": "SSCR02:2a22f",
+"kind": "code",
+"jp": "%sは いのりを こめた！"
+},
+{
+"id": "SSCR02:2a36f",
+"kind": "code",
+"jp": "しかし 効果がなかった。"
+},
+{
+"id": "SSCR02:2a3bc",
+"kind": "code",
+"jp": "%sは 具合がわるくなった！"
+},
+{
+"id": "SSCR02:2a9b2",
+"kind": "code",
+"jp": "%sの ベロよせ！"
+},
+{
+"id": "SSCR02:2aa90",
+"kind": "code",
+"jp": "しかし うごかせなかった！"
+},
+{
+"id": "SSCR02:2affc",
+"kind": "code",
+"jp": "%sは 手も足も出ない！"
+},
+{
+"id": "SSCR02:2b16b",
+"kind": "code",
+"jp": "%sには とりつけない！"
+},
+{
+"id": "SSCR02:2b1ac",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2b23d",
+"kind": "code",
+"jp": "%sに とりついた！"
+},
+{
+"id": "SSCR02:2b273",
+"kind": "code",
+"jp": "%sに とりついた！"
+},
+{
+"id": "SSCR02:2bee0",
+"kind": "code",
+"jp": "%s「運命のサイコロじゃ～～！」"
+},
+{
+"id": "SSCR02:2c01c",
+"kind": "code",
+"jp": "%s「鬼の目が でたぞ！」"
+},
+{
+"id": "SSCR02:2c057",
+"kind": "code",
+"jp": "%s「炎の目が でたぞ！」"
+},
+{
+"id": "SSCR02:2c092",
+"kind": "code",
+"jp": "%s「オカメの目が でたぞ！」"
+},
+{
+"id": "SSCR02:2c0d1",
+"kind": "code",
+"jp": "%s「ヒョットコの目が でたぞ！」"
+},
+{
+"id": "SSCR02:2c812",
+"kind": "code",
+"jp": "%sは つむじ風を おこした！"
+},
+{
+"id": "SSCR02:2ca2e",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2ca37",
+"kind": "code",
+"jp": "不思議な 踊りを踊った！"
+},
+{
+"id": "SSCR02:2cab7",
+"kind": "code",
+"jp": "しかし なんともなかった。"
+},
+{
+"id": "SSCR02:2cb0e",
+"kind": "code",
+"jp": "%sの"
+},
+{
+"id": "SSCR02:2cb49",
+"kind": "code",
+"jp": "最大満腹度が%d％に なってしまった！"
+},
+{
+"id": "SSCR02:2cb99",
+"kind": "code",
+"jp": "満腹度が%d％に なってしまった！"
+},
+{
+"id": "SSCR02:2d1bf",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2d1d5",
+"kind": "code",
+"jp": "%sを盗んだ。"
+},
+{
+"id": "SSCR02:2d24c",
+"kind": "code",
+"jp": "しかし なにも ぬすまれなかった。"
+},
+{
+"id": "SSCR02:2d3e6",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:2d87f",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2d888",
+"kind": "code",
+"jp": "投げられない！"
+},
+{
+"id": "SSCR02:2d9f8",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2da0a",
+"kind": "code",
+"jp": "%sを 投げた！"
+},
+{
+"id": "SSCR02:2dd71",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2dd83",
+"kind": "code",
+"jp": "%sに 当たった！"
+},
+{
+"id": "SSCR02:2e0dc",
+"kind": "code",
+"jp": "%sの 貫通光線！"
+},
+{
+"id": "SSCR02:2e2a1",
+"kind": "code",
+"jp": "%sは 助けを 呼んだ！"
+},
+{
+"id": "SSCR02:2ea2c",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2ea3e",
+"kind": "code",
+"jp": "%sを 召喚した！"
+},
+{
+"id": "SSCR02:2eadb",
+"kind": "code",
+"jp": "%sは パワーアップした！"
+},
+{
+"id": "SSCR02:2ebab",
+"kind": "code",
+"jp": "%sは 力を さずけた！"
+},
+{
+"id": "SSCR02:2f0d7",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2f0fa",
+"kind": "code",
+"jp": "%sを 食べた！"
+},
+{
+"id": "SSCR02:2f11c",
+"kind": "code",
+"jp": "%sを 食べた！"
+},
+{
+"id": "SSCR02:2f4d9",
+"kind": "code",
+"jp": "%sは 花粉を まいた！"
+},
+{
+"id": "SSCR02:2f5bd",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:2f5c6",
+"kind": "code",
+"jp": "ちからが １ポイント 下がった。"
+},
+{
+"id": "SSCR02:30230",
+"kind": "code",
+"jp": "%s「運命のサイコロじゃ～～！」"
+},
+{
+"id": "SSCR02:3036c",
+"kind": "code",
+"jp": "%s「鬼の目が でたぞ！」"
+},
+{
+"id": "SSCR02:303a7",
+"kind": "code",
+"jp": "%s「炎の目が でたぞ！」"
+},
+{
+"id": "SSCR02:303e2",
+"kind": "code",
+"jp": "%s「オカメの目が でたぞ！」"
+},
+{
+"id": "SSCR02:30421",
+"kind": "code",
+"jp": "%s「ヒョットコの目が でたぞ！」"
+},
+{
+"id": "SSCR02:311a6",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:311b8",
+"kind": "code",
+"jp": "%sを 召喚した！"
+},
+{
+"id": "SSCR02:31255",
+"kind": "code",
+"jp": "%sは パワーアップした！"
+},
+{
+"id": "SSCR02:31325",
+"kind": "code",
+"jp": "%sは 力を さずけた！"
+},
+{
+"id": "SSCR02:321ef",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR02:32201",
+"kind": "code",
+"jp": "%sを 回復させた！"
+},
+{
+"id": "SSCR02:32a9f",
+"kind": "code",
+"jp": "%sは 放電した！"
+},
+{
+"id": "SSCR02:32ba2",
+"kind": "code",
+"jp": "炎は さらに強くなった。"
+}
+]

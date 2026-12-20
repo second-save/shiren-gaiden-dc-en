@@ -1,0 +1,324 @@
+[
+{
+"id": "SSCR82:00e65",
+"kind": "fmt",
+"jp": "%2d階"
+},
+{
+"id": "SSCR82:01587",
+"kind": "code",
+"jp": "番犬隊だ！"
+},
+{
+"id": "SSCR82:0159e",
+"kind": "code",
+"jp": "盗賊番隊だ！"
+},
+{
+"id": "SSCR82:015b7",
+"kind": "code",
+"jp": "モンスターハウスだ！"
+},
+{
+"id": "SSCR82:015d8",
+"kind": "code",
+"jp": "ゴーストハウスだ！"
+},
+{
+"id": "SSCR82:015f7",
+"kind": "code",
+"jp": "パワーハウスだ！"
+},
+{
+"id": "SSCR82:01614",
+"kind": "code",
+"jp": "ドレインハウスだ！"
+},
+{
+"id": "SSCR82:01633",
+"kind": "code",
+"jp": "一ツ目ハウスだ！"
+},
+{
+"id": "SSCR82:01650",
+"kind": "code",
+"jp": "水中ハウスだ！"
+},
+{
+"id": "SSCR82:0166b",
+"kind": "code",
+"jp": "ドラゴンハウスだ！"
+},
+{
+"id": "SSCR82:0168a",
+"kind": "code",
+"jp": "投げ物ハウスだ！"
+},
+{
+"id": "SSCR82:016a7",
+"kind": "code",
+"jp": "マジックハウスだ！"
+},
+{
+"id": "SSCR82:01756",
+"kind": "code",
+"jp": "しかし、遠くがよく見えない！"
+},
+{
+"id": "SSCR82:01ada",
+"kind": "set",
+"jp": "ＲＭＡＰじゃない"
+},
+{
+"id": "SSCR82:01afc",
+"kind": "set",
+"jp": "普通の地形"
+},
+{
+"id": "SSCR82:01b18",
+"kind": "set",
+"jp": "大部屋"
+},
+{
+"id": "SSCR82:01b30",
+"kind": "set",
+"jp": "２部屋"
+},
+{
+"id": "SSCR82:01b48",
+"kind": "set",
+"jp": "４部屋"
+},
+{
+"id": "SSCR82:01b60",
+"kind": "set",
+"jp": "内周ループ"
+},
+{
+"id": "SSCR82:01b7c",
+"kind": "set",
+"jp": "外周ループ"
+},
+{
+"id": "SSCR82:01b98",
+"kind": "set",
+"jp": "一筆書き"
+},
+{
+"id": "SSCR82:01bb2",
+"kind": "set",
+"jp": "左右分割"
+},
+{
+"id": "SSCR82:01bcc",
+"kind": "set",
+"jp": "ワープルーム"
+},
+{
+"id": "SSCR82:01bea",
+"kind": "set",
+"jp": "巨大迷路"
+},
+{
+"id": "SSCR82:01c04",
+"kind": "set",
+"jp": "大部屋＋岩"
+},
+{
+"id": "SSCR82:01c20",
+"kind": "set",
+"jp": "大部屋＋谷"
+},
+{
+"id": "SSCR82:01c3c",
+"kind": "set",
+"jp": "大部屋+水"
+},
+{
+"id": "SSCR82:01c57",
+"kind": "set",
+"jp": "中部屋"
+},
+{
+"id": "SSCR82:01c6f",
+"kind": "set",
+"jp": "ヘッドオン"
+},
+{
+"id": "SSCR82:01c8b",
+"kind": "set",
+"jp": "生える小部屋"
+},
+{
+"id": "SSCR82:01ca9",
+"kind": "set",
+"jp": "鉄アレイ"
+},
+{
+"id": "SSCR82:01cb9",
+"kind": "set",
+"jp": "謎な地形"
+},
+{
+"id": "SSCR82:02a34",
+"kind": "fmt",
+"jp": "[%s] stg %d %d階"
+},
+{
+"id": "SSCR82:02a52",
+"kind": "fmt",
+"jp": "ダンジョンシード     %5d"
+},
+{
+"id": "SSCR82:02a84",
+"kind": "fmt",
+"jp": "ダンジョンタイム  %s"
+},
+{
+"id": "SSCR82:02ab4",
+"kind": "fmt",
+"jp": "トータルタイム　  %s"
+},
+{
+"id": "SSCR82:02afa",
+"kind": "fmt",
+"jp": "進行フロア　　　    %6d  %5d"
+},
+{
+"id": "SSCR82:02b48",
+"kind": "fmt",
+"jp": "ターントータル　    %6d  %5d"
+},
+{
+"id": "SSCR82:02b8b",
+"kind": "fmt",
+"jp": "持ち込み値段　　    %6d  %5d"
+},
+{
+"id": "SSCR82:02bce",
+"kind": "fmt",
+"jp": "武盾値段トータル    %6d  %5d"
+},
+{
+"id": "SSCR82:02c07",
+"kind": "fmt",
+"jp": "取得経験値　　　    %6d"
+},
+{
+"id": "SSCR82:02c26",
+"kind": "fmt",
+"jp": "スコアトータル　    %6d"
+},
+{
+"id": "SSCR82:035a4",
+"kind": "code",
+"jp": "5憚"
+},
+{
+"id": "SSCR82:046c4",
+"kind": "raw",
+"jp": "テスト",
+"max": 6
+},
+{
+"id": "SSCR82:046cb",
+"kind": "raw",
+"jp": "デバッグ",
+"max": 8
+},
+{
+"id": "SSCR82:046d4",
+"kind": "raw",
+"jp": "天輪国初級",
+"max": 10
+},
+{
+"id": "SSCR82:046df",
+"kind": "raw",
+"jp": "天輪国上級",
+"max": 10
+},
+{
+"id": "SSCR82:046ea",
+"kind": "raw",
+"jp": "鋼賀の隠し穴",
+"max": 12
+},
+{
+"id": "SSCR82:046f7",
+"kind": "raw",
+"jp": "祭来国",
+"max": 6
+},
+{
+"id": "SSCR82:046fe",
+"kind": "raw",
+"jp": "カカ・ルーの試練",
+"max": 16
+},
+{
+"id": "SSCR82:0470f",
+"kind": "raw",
+"jp": "ギトーの試練",
+"max": 12
+},
+{
+"id": "SSCR82:0471c",
+"kind": "raw",
+"jp": "ドラスの試練",
+"max": 12
+},
+{
+"id": "SSCR82:04729",
+"kind": "raw",
+"jp": "ブフーの試練",
+"max": 12
+},
+{
+"id": "SSCR82:04736",
+"kind": "raw",
+"jp": "ムラドの試練",
+"max": 12
+},
+{
+"id": "SSCR82:04743",
+"kind": "raw",
+"jp": "クロンの試練",
+"max": 12
+},
+{
+"id": "SSCR82:04750",
+"kind": "raw",
+"jp": "リーバの試練",
+"max": 12
+},
+{
+"id": "SSCR82:0475d",
+"kind": "raw",
+"jp": "星華の大筒",
+"max": 10
+},
+{
+"id": "SSCR82:04768",
+"kind": "raw",
+"jp": "白蛇島",
+"max": 6
+},
+{
+"id": "SSCR82:0476f",
+"kind": "raw",
+"jp": "十六夜の里",
+"max": 10
+},
+{
+"id": "SSCR82:0477a",
+"kind": "raw",
+"jp": "八神楽の森",
+"max": 10
+},
+{
+"id": "SSCR82:05755",
+"kind": "dbg",
+"jp": "GetRndPos err\nルームではない場所。\n%s"
+}
+]

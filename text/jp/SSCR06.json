@@ -1,0 +1,1093 @@
+[
+{
+"id": "SSCR06:00cca",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:00cd3",
+"kind": "code",
+"jp": "%sを 読んだ。"
+},
+{
+"id": "SSCR06:012c4",
+"kind": "code",
+"jp": "その場から 動けなくした！"
+},
+{
+"id": "SSCR06:01505",
+"kind": "code",
+"jp": "部屋にあったワナが なくなった！"
+},
+{
+"id": "SSCR06:0179c",
+"kind": "code",
+"jp": "攻撃が外れなくなった！"
+},
+{
+"id": "SSCR06:01834",
+"kind": "code",
+"jp": "ダンジョンが明るくなった！"
+},
+{
+"id": "SSCR06:01fd5",
+"kind": "code",
+"jp": "%sは モンスターに囲まれた！"
+},
+{
+"id": "SSCR06:0203a",
+"kind": "code",
+"jp": "%sは 足が遅くなってしまった！"
+},
+{
+"id": "SSCR06:020f3",
+"kind": "code",
+"jp": "%sの 体力がうばわれていく。"
+},
+{
+"id": "SSCR06:0216c",
+"kind": "code",
+"jp": "%sは 口がつかえなくなってしまった！"
+},
+{
+"id": "SSCR06:02318",
+"kind": "code",
+"jp": "みんなで がんばれる気になった！"
+},
+{
+"id": "SSCR06:023b6",
+"kind": "code",
+"jp": "文字がにじんで読めない。"
+},
+{
+"id": "SSCR06:024bb",
+"kind": "code",
+"jp": "しかし 呪文が書かれていなかった。"
+},
+{
+"id": "SSCR06:02504",
+"kind": "code",
+"jp": "字がにじんで 転写できなかった。"
+},
+{
+"id": "SSCR06:02543",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR06:02575",
+"kind": "code",
+"jp": "%sの呪文を 転写した！"
+},
+{
+"id": "SSCR06:02594",
+"kind": "code",
+"jp": "%sの呪文を"
+},
+{
+"id": "SSCR06:025bb",
+"kind": "code",
+"jp": "転写した！"
+},
+{
+"id": "SSCR06:02729",
+"kind": "code",
+"jp": "しばらく 物が飛ばなくなった！"
+},
+{
+"id": "SSCR06:02a2d",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:02a5a",
+"kind": "code",
+"jp": "とっても じょうぶになった!"
+},
+{
+"id": "SSCR06:02ca8",
+"kind": "code",
+"jp": "魔物を金縛りにした!"
+},
+{
+"id": "SSCR06:02df7",
+"kind": "code",
+"jp": "いろんな状態が回復した!"
+},
+{
+"id": "SSCR06:02e5a",
+"kind": "code",
+"jp": "ちからが回復した!"
+},
+{
+"id": "SSCR06:02f88",
+"kind": "code",
+"jp": "装備の呪いがすべてとけた!"
+},
+{
+"id": "SSCR06:02fed",
+"kind": "code",
+"jp": "%dギタン手に入れた!"
+},
+{
+"id": "SSCR06:0304a",
+"kind": "code",
+"jp": "ＨＰが回復した。"
+},
+{
+"id": "SSCR06:03127",
+"kind": "code",
+"jp": "壁が崩れて大部屋になった!"
+},
+{
+"id": "SSCR06:034b2",
+"kind": "code",
+"jp": "フロアの水が ひあがった！"
+},
+{
+"id": "SSCR06:03632",
+"kind": "code",
+"jp": "持っていたアイテムの呪いが解けた！！"
+},
+{
+"id": "SSCR06:036fe",
+"kind": "code",
+"jp": "装備していた%sは"
+},
+{
+"id": "SSCR06:03740",
+"kind": "code",
+"jp": "%sに強化された。"
+},
+{
+"id": "SSCR06:0379b",
+"kind": "code",
+"jp": "これ以上強くならない。"
+},
+{
+"id": "SSCR06:037e6",
+"kind": "code",
+"jp": "呪いが解けた。"
+},
+{
+"id": "SSCR06:038ac",
+"kind": "code",
+"jp": "装備していた%sは"
+},
+{
+"id": "SSCR06:038ee",
+"kind": "code",
+"jp": "%sに強化された。"
+},
+{
+"id": "SSCR06:03995",
+"kind": "code",
+"jp": "これ以上強くならない。"
+},
+{
+"id": "SSCR06:039e0",
+"kind": "code",
+"jp": "呪いが解けた。"
+},
+{
+"id": "SSCR06:03b4a",
+"kind": "code",
+"jp": "%sは 背中がゾワゾワした!"
+},
+{
+"id": "SSCR06:03c68",
+"kind": "code",
+"jp": "ラッキー!"
+},
+{
+"id": "SSCR06:03c8a",
+"kind": "code",
+"jp": "すべてのアイテムが 識別された!"
+},
+{
+"id": "SSCR06:03cfb",
+"kind": "code",
+"jp": "これは %sに"
+},
+{
+"id": "SSCR06:03d0d",
+"kind": "code",
+"jp": "まちがいない!"
+},
+{
+"id": "SSCR06:03d4a",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:03d6b",
+"kind": "code",
+"jp": "%sだった。"
+},
+{
+"id": "SSCR06:03f1a",
+"kind": "code",
+"jp": "%sの容量が %dふえた。"
+},
+{
+"id": "SSCR06:04415",
+"kind": "code",
+"jp": "%sは メッキされた!"
+},
+{
+"id": "SSCR06:04438",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:04443",
+"kind": "code",
+"jp": "すでにメッキずみだった。"
+},
+{
+"id": "SSCR06:04468",
+"kind": "code",
+"jp": "しかし%sを"
+},
+{
+"id": "SSCR06:04479",
+"kind": "code",
+"jp": "メッキすることはできなかった。"
+},
+{
+"id": "SSCR06:044a4",
+"kind": "code",
+"jp": "%sのヒビが なおった！"
+},
+{
+"id": "SSCR06:044d7",
+"kind": "code",
+"jp": "%sは \\rラセン風魔の盾になった!"
+},
+{
+"id": "SSCR06:0456a",
+"kind": "code",
+"jp": "%sは "
+},
+{
+"id": "SSCR06:04632",
+"kind": "code",
+"jp": "%sは ぴったりと ゆかに"
+},
+{
+"id": "SSCR06:0464f",
+"kind": "code",
+"jp": "はりついて ひろえない。"
+},
+{
+"id": "SSCR06:0466c",
+"kind": "code",
+"jp": "%sは ぴったりと"
+},
+{
+"id": "SSCR06:04682",
+"kind": "code",
+"jp": "ゆかに はりついて ひろえない。"
+},
+{
+"id": "SSCR06:04807",
+"kind": "code",
+"jp": "%sを思い出した！！"
+},
+{
+"id": "SSCR06:04821",
+"kind": "code",
+"jp": "%sを覚えた！！"
+},
+{
+"id": "SSCR06:04926",
+"kind": "code",
+"jp": "技は思い出せなかった。"
+},
+{
+"id": "SSCR06:049c7",
+"kind": "code",
+"jp": "%sを思い出した！！"
+},
+{
+"id": "SSCR06:04f1e",
+"kind": "code",
+"jp": "%sは 混乱がとけた。"
+},
+{
+"id": "SSCR06:04f58",
+"kind": "code",
+"jp": "何も起こらなかった。"
+},
+{
+"id": "SSCR06:04f86",
+"kind": "code",
+"jp": "もうじゅうぶん強かった。"
+},
+{
+"id": "SSCR06:04fb8",
+"kind": "code",
+"jp": "これいじょうレベルは下がらない。"
+},
+{
+"id": "SSCR06:0542c",
+"kind": "code",
+"jp": "%sは 成仏した。"
+},
+{
+"id": "SSCR06:0553d",
+"kind": "code",
+"jp": "%sの最大満腹度が%d％増えた。"
+},
+{
+"id": "SSCR06:05642",
+"kind": "code",
+"jp": "%sの最大満腹度が%d％減った。"
+},
+{
+"id": "SSCR06:05776",
+"kind": "code",
+"jp": "%sのちからが 回復した。"
+},
+{
+"id": "SSCR06:059fb",
+"kind": "code",
+"jp": "%sのちからが"
+},
+{
+"id": "SSCR06:05a0c",
+"kind": "code",
+"jp": "%dポイント下がった！"
+},
+{
+"id": "SSCR06:05acf",
+"kind": "code",
+"jp": "%sは足が遅くなった！"
+},
+{
+"id": "SSCR06:05c9e",
+"kind": "code",
+"jp": "しかし %sは ねむらなかった！"
+},
+{
+"id": "SSCR06:05f19",
+"kind": "code",
+"jp": "%sは 足が 速くなった！"
+},
+{
+"id": "SSCR06:06037",
+"kind": "code",
+"jp": "%sは 草と種が よくきくようになった!"
+},
+{
+"id": "SSCR06:06062",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0606b",
+"kind": "code",
+"jp": "草と種が よくきくようになった!"
+},
+{
+"id": "SSCR06:06184",
+"kind": "code",
+"jp": "%sの最大ＨＰが"
+},
+{
+"id": "SSCR06:06197",
+"kind": "code",
+"jp": "%d ポイント増えた"
+},
+{
+"id": "SSCR06:06431",
+"kind": "code",
+"jp": "炎の息が %sを こがす！"
+},
+{
+"id": "SSCR06:08cad",
+"kind": "code",
+"jp": "%sは "
+},
+{
+"id": "SSCR06:08e7a",
+"kind": "code",
+"jp": "%sは "
+},
+{
+"id": "SSCR06:08fb9",
+"kind": "dbg",
+"jp": "効果はまだ %s　IE_USE"
+},
+{
+"id": "SSCR06:08ffd",
+"kind": "dbg",
+"jp": "効果はまだ %s　IE_PACK"
+},
+{
+"id": "SSCR06:09235",
+"kind": "code",
+"jp": "撃つことができない!"
+},
+{
+"id": "SSCR06:0929d",
+"kind": "code",
+"jp": "転がすことができない!"
+},
+{
+"id": "SSCR06:092c2",
+"kind": "code",
+"jp": "投げることができない!"
+},
+{
+"id": "SSCR06:092dd",
+"kind": "code",
+"jp": "撃つことができない!"
+},
+{
+"id": "SSCR06:0960c",
+"kind": "raw",
+"jp": "足もとのアイテムを\n使っている途中で消えたとき。\nなど 特殊な場合のみ正常動作です。\n",
+"max": 82
+},
+{
+"id": "SSCR06:0989d",
+"kind": "fmt",
+"jp": "【%sのひぎしょ】"
+},
+{
+"id": "SSCR06:098ee",
+"kind": "set",
+"jp": "攻撃"
+},
+{
+"id": "SSCR06:098fa",
+"kind": "set",
+"jp": "守備"
+},
+{
+"id": "SSCR06:09903",
+"kind": "fmt",
+"jp": "{010B}基本%s力 %dポイント{0102}"
+},
+{
+"id": "SSCR06:0996e",
+"kind": "fmt",
+"jp": "{010B}必要枚数 %d枚{0102}"
+},
+{
+"id": "SSCR06:09f87",
+"kind": "fmt",
+"jp": "レベル %3d/%3d"
+},
+{
+"id": "SSCR06:09fb7",
+"kind": "fmt",
+"jp": "攻撃力 %7d"
+},
+{
+"id": "SSCR06:09fcf",
+"kind": "fmt",
+"jp": "経験値 %7d"
+},
+{
+"id": "SSCR06:09fe1",
+"kind": "fmt",
+"jp": "ちから %7d"
+},
+{
+"id": "SSCR06:09ff3",
+"kind": "fmt",
+"jp": "防御力 %7d"
+},
+{
+"id": "SSCR06:0a01e",
+"kind": "fmt",
+"jp": "登録されています"
+},
+{
+"id": "SSCR06:0a070",
+"kind": "fmt",
+"jp": "登録されていません"
+},
+{
+"id": "SSCR06:0a0d5",
+"kind": "fmt",
+"jp": "%sの箱が登録されています"
+},
+{
+"id": "SSCR06:0aff3",
+"kind": "dbg",
+"jp": "Item::%s\nchrGetMetubusiは無いッス\nTRON!"
+},
+{
+"id": "SSCR06:0b02a",
+"kind": "dbg",
+"jp": "Item::%s\\chrGetSeeInvisibleは無いッス\nTRON!"
+},
+{
+"id": "SSCR06:0b567",
+"kind": "code",
+"jp": "%sのＨＰが %d 回復した。"
+},
+{
+"id": "SSCR06:0b5bc",
+"kind": "set",
+"jp": "%sの"
+},
+{
+"id": "SSCR06:0b5c7",
+"kind": "set",
+"jp": "最大ＨＰが %d ポイント増えた。"
+},
+{
+"id": "SSCR06:0b765",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0b77e",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR06:0b797",
+"kind": "code",
+"jp": "%sの中に。"
+},
+{
+"id": "SSCR06:0b7b6",
+"kind": "code",
+"jp": "%sを 入れた。"
+},
+{
+"id": "SSCR06:0b7d8",
+"kind": "code",
+"jp": "%sは 割れた。"
+},
+{
+"id": "SSCR06:0b7ed",
+"kind": "code",
+"jp": "%dポイントのダメージを あたえた。"
+},
+{
+"id": "SSCR06:0b97c",
+"kind": "code",
+"jp": "%sは 水の中に落ちた。"
+},
+{
+"id": "SSCR06:0b99b",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0b9a6",
+"kind": "code",
+"jp": "水の中に落ちた。"
+},
+{
+"id": "SSCR06:0b9c6",
+"kind": "code",
+"jp": "%sは 水たまりに落ちた。"
+},
+{
+"id": "SSCR06:0b9e7",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0b9f2",
+"kind": "code",
+"jp": "水たまりに落ちた。"
+},
+{
+"id": "SSCR06:0ba14",
+"kind": "code",
+"jp": "%sは 地面に落ちた。"
+},
+{
+"id": "SSCR06:0ba31",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0ba3c",
+"kind": "code",
+"jp": "地面に落ちた。"
+},
+{
+"id": "SSCR06:0ba87",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0ba90",
+"kind": "code",
+"jp": "%sを食べた。"
+},
+{
+"id": "SSCR06:0bb49",
+"kind": "code",
+"jp": "%sは もうかじれない……。"
+},
+{
+"id": "SSCR06:0bb6c",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0bb77",
+"kind": "code",
+"jp": "もうかじれない……。"
+},
+{
+"id": "SSCR06:0bba0",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0bba9",
+"kind": "code",
+"jp": "%sを かじった。"
+},
+{
+"id": "SSCR06:0c45f",
+"kind": "code",
+"jp": "しかし願いはかなわなかった。"
+},
+{
+"id": "SSCR06:0c4f8",
+"kind": "code",
+"jp": "もっている壺の容量が増えた！"
+},
+{
+"id": "SSCR06:0c58c",
+"kind": "code",
+"jp": "%sは メッキされた!"
+},
+{
+"id": "SSCR06:0c617",
+"kind": "code",
+"jp": "%sは メッキされた!"
+},
+{
+"id": "SSCR06:0c6ad",
+"kind": "code",
+"jp": "%sのヒビが なおった！"
+},
+{
+"id": "SSCR06:0c746",
+"kind": "code",
+"jp": "%sのヒビが なおった！"
+},
+{
+"id": "SSCR06:0cf88",
+"kind": "code",
+"jp": "%sのちからが%dポイント下がった。"
+},
+{
+"id": "SSCR06:0cfb2",
+"kind": "code",
+"jp": "%sのちからが"
+},
+{
+"id": "SSCR06:0cfc3",
+"kind": "code",
+"jp": "%dポイント下がった。"
+},
+{
+"id": "SSCR06:0d013",
+"kind": "code",
+"jp": "%sのちからは"
+},
+{
+"id": "SSCR06:0d024",
+"kind": "code",
+"jp": "０になってしまった！"
+},
+{
+"id": "SSCR06:0d389",
+"kind": "code",
+"jp": "ここでは 撃てない。"
+},
+{
+"id": "SSCR06:0d3ad",
+"kind": "code",
+"jp": "ここでは 転がせられない。"
+},
+{
+"id": "SSCR06:0d3cc",
+"kind": "code",
+"jp": "ここでは 投げられない。"
+},
+{
+"id": "SSCR06:0d9bd",
+"kind": "code",
+"jp": "%sは とまった。"
+},
+{
+"id": "SSCR06:0ddaf",
+"kind": "code",
+"jp": "投げることができない!"
+},
+{
+"id": "SSCR06:0e0be",
+"kind": "code",
+"jp": "%sは 外れた。"
+},
+{
+"id": "SSCR06:0e0f4",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0e0fd",
+"kind": "code",
+"jp": "%sに 当たった!"
+},
+{
+"id": "SSCR06:0e472",
+"kind": "code",
+"jp": "壺の中に身を隠した!"
+},
+{
+"id": "SSCR06:0e4d3",
+"kind": "code",
+"jp": "壺から 出られなくなった。"
+},
+{
+"id": "SSCR06:0e562",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0e56b",
+"kind": "code",
+"jp": "壺の中に閉じ込められた!"
+},
+{
+"id": "SSCR06:0e588",
+"kind": "code",
+"jp": "%sを"
+},
+{
+"id": "SSCR06:0e591",
+"kind": "code",
+"jp": "壺の中に閉じ込めた!"
+},
+{
+"id": "SSCR06:0e5ff",
+"kind": "code",
+"jp": "壺から 出られなくなった。"
+},
+{
+"id": "SSCR06:0e66e",
+"kind": "code",
+"jp": "壺のなかに 壺は 入れられない。"
+},
+{
+"id": "SSCR06:0e6b2",
+"kind": "code",
+"jp": "壺のなかに エレキ箱は 入れられない。"
+},
+{
+"id": "SSCR06:0e705",
+"kind": "code",
+"jp": "%sは いっぱいだ。"
+},
+{
+"id": "SSCR06:0e754",
+"kind": "code",
+"jp": "%sは 呪われていて"
+},
+{
+"id": "SSCR06:0e76c",
+"kind": "code",
+"jp": "入れることができない。"
+},
+{
+"id": "SSCR06:0ed88",
+"kind": "code",
+"jp": "壺の中がいっぱいだったので 平気だった。"
+},
+{
+"id": "SSCR06:0ee35",
+"kind": "code",
+"jp": "武器がつっかえて すいこまれなかった!"
+},
+{
+"id": "SSCR06:0eebf",
+"kind": "code",
+"jp": "盾がつっかえて すいこまれなかった!"
+},
+{
+"id": "SSCR06:0ef0e",
+"kind": "code",
+"jp": "なんと! 手が抜けなくなってしまった!"
+},
+{
+"id": "SSCR06:0efad",
+"kind": "code",
+"jp": "手がすいこまれそうになったけど"
+},
+{
+"id": "SSCR06:0efe3",
+"kind": "code",
+"jp": "手が じゆうになった!"
+},
+{
+"id": "SSCR06:0f143",
+"kind": "code",
+"jp": "%sは 水を まいた。"
+},
+{
+"id": "SSCR06:0f1d6",
+"kind": "code",
+"jp": "%sに 水が かかった。"
+},
+{
+"id": "SSCR06:0f235",
+"kind": "code",
+"jp": "%sに 水が かかった。"
+},
+{
+"id": "SSCR06:0f28f",
+"kind": "code",
+"jp": "%sに 水が かかった。"
+},
+{
+"id": "SSCR06:0f2e0",
+"kind": "code",
+"jp": "%sはしけって こわれてしまった。"
+},
+{
+"id": "SSCR06:0f307",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0f310",
+"kind": "code",
+"jp": "しけって こわれてしまった。"
+},
+{
+"id": "SSCR06:0f3b8",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0f3c3",
+"kind": "code",
+"jp": "%sだった。"
+},
+{
+"id": "SSCR06:0f401",
+"kind": "code",
+"jp": "%sは いっぱいだ。"
+},
+{
+"id": "SSCR06:0f446",
+"kind": "code",
+"jp": "ここでは 水をくめない。"
+},
+{
+"id": "SSCR06:0f4c5",
+"kind": "code",
+"jp": "%sで 水をくみとった。"
+},
+{
+"id": "SSCR06:0f919",
+"kind": "code",
+"jp": "%sから声が聞こえる。"
+},
+{
+"id": "SSCR06:0f937",
+"kind": "code",
+"jp": "%sから"
+},
+{
+"id": "SSCR06:0f944",
+"kind": "code",
+"jp": "声が聞こえる。"
+},
+{
+"id": "SSCR06:0f97f",
+"kind": "code",
+"jp": "HPガ半分以上回復シナイト変身デキマセン。"
+},
+{
+"id": "SSCR06:0f9d4",
+"kind": "code",
+"jp": "存在ガ 封印サレテイテ変身デキマセン。"
+},
+{
+"id": "SSCR06:0fa40",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0fa61",
+"kind": "code",
+"jp": "呪われていて変身できない！"
+},
+{
+"id": "SSCR06:0fb72",
+"kind": "code",
+"jp": "不思議な力で出現できなかった。"
+},
+{
+"id": "SSCR06:0fcc0",
+"kind": "code",
+"jp": "不思議な力で出現できなかった。"
+},
+{
+"id": "SSCR06:0fd26",
+"kind": "code",
+"jp": "不思議な力で出現できなかった。"
+},
+{
+"id": "SSCR06:0fe4b",
+"kind": "code",
+"jp": "入れるスペースが無い。"
+},
+{
+"id": "SSCR06:0fec9",
+"kind": "code",
+"jp": "%sに"
+},
+{
+"id": "SSCR06:0fed4",
+"kind": "code",
+"jp": "%sを 取りつけた。"
+},
+{
+"id": "SSCR06:0ff0f",
+"kind": "code",
+"jp": "回路以外は 入れられない。"
+},
+{
+"id": "SSCR06:0ff59",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:0ff7a",
+"kind": "code",
+"jp": "呪われていて装着できない！"
+},
+{
+"id": "SSCR06:10047",
+"kind": "code",
+"jp": "不正なエレキ箱？"
+},
+{
+"id": "SSCR06:10f97",
+"kind": "code",
+"jp": "具は大量の梅干だった！"
+},
+{
+"id": "SSCR06:10fe3",
+"kind": "code",
+"jp": "強烈な防腐効果で、"
+},
+{
+"id": "SSCR06:1101a",
+"kind": "code",
+"jp": "しばらくは まずそうなおにぎりも"
+},
+{
+"id": "SSCR06:1103c",
+"kind": "code",
+"jp": "おいしく食べれそうだ！"
+},
+{
+"id": "SSCR06:11080",
+"kind": "code",
+"jp": "具は弟切草だった！"
+},
+{
+"id": "SSCR06:11095",
+"kind": "code",
+"jp": "ちょっとにがいぞ！"
+},
+{
+"id": "SSCR06:1112b",
+"kind": "code",
+"jp": "%sは 混乱がとけた。"
+},
+{
+"id": "SSCR06:11166",
+"kind": "code",
+"jp": "具はお茶の葉っぱだった！"
+},
+{
+"id": "SSCR06:11181",
+"kind": "code",
+"jp": "すっごい苦い！"
+},
+{
+"id": "SSCR06:111c5",
+"kind": "code",
+"jp": "おかげで しばらく"
+},
+{
+"id": "SSCR06:111d9",
+"kind": "code",
+"jp": "眠れなくなった！"
+},
+{
+"id": "SSCR06:1124b",
+"kind": "code",
+"jp": "ＨＰが %d 回復した"
+},
+{
+"id": "SSCR06:11357",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:11360",
+"kind": "code",
+"jp": "%sを ふった。"
+},
+{
+"id": "SSCR06:12b65",
+"kind": "code",
+"jp": "しかし呪いのせいで何も起こらなかった。"
+},
+{
+"id": "SSCR06:12bdf",
+"kind": "code",
+"jp": "%sには 効かなかった!"
+},
+{
+"id": "SSCR06:12d34",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:12e9c",
+"kind": "code",
+"jp": "%sは"
+},
+{
+"id": "SSCR06:13020",
+"kind": "code",
+"jp": "しかし 不思議な力で"
+},
+{
+"id": "SSCR06:13036",
+"kind": "code",
+"jp": "%sは 消えてしまった……。"
+},
+{
+"id": "SSCR06:13113",
+"kind": "code",
+"jp": "なにものかにぶつかった！"
+},
+{
+"id": "SSCR06:13131",
+"kind": "code",
+"jp": "なんと! ンドゥバだった!"
+}
+]
